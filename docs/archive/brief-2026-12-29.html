@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>每日全球要闻简报 · 2026-12-29</title>
+<style>
+:root{--bg:#f4f6f9;--paper:#fff;--ink:#172033;--ink2:#4b586c;--ink3:#8794a8;--line:#e5eaf1;--accent:#1d4ed8;--soft:#eef4ff;--shadow:0 2px 14px rgba(23,32,51,.06)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.72}
+.wrap{max-width:720px;margin:0 auto;padding:0 0 44px}
+header{background:linear-gradient(155deg,#111c33,#1d3d73 58%,#245092);color:#fff;padding:30px 22px 26px}
+.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;opacity:.72;margin-bottom:10px}
+h1{margin:0;font-size:25px;line-height:1.35;font-weight:750}
+.date{margin-top:10px;font-size:13px;opacity:.88}
+.meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.meta span{font-size:11px;line-height:1.4;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.16)}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--ink2);font-size:12px;font-weight:650;padding:5px 12px;border-radius:999px;background:#f1f4f9}
+nav a:active,nav a:hover{background:var(--soft);color:var(--accent)}
+.filter-bar{max-width:720px;margin:0 auto;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:10px 16px 0}
+.filter-bar::-webkit-scrollbar{display:none}
+.filter-chip{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);color:var(--ink2);border-radius:999px;padding:5px 13px;font-size:12px;font-weight:650;cursor:pointer}
+.filter-chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.toolbar{max-width:720px;margin:0 auto;padding:10px 16px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--ink3)}
+select,button,input{font:inherit}
+select,input{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 10px;font-size:12px}
+#searchInput{min-width:190px;flex:1 1 220px}
+button{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--accent);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer}
+main{padding:16px 14px 0}
+section{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);margin-bottom:16px;overflow:hidden}
+.sec-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);background:#fafbfd}
+.dot{width:8px;height:22px;border-radius:4px;flex:0 0 auto}
+.sec-head h2{margin:0;font-size:16px;font-weight:750}
+.en{font-size:11px;color:var(--ink3);letter-spacing:.08em;margin-left:auto;text-transform:uppercase}
+.sec-toggle{margin-left:8px;flex-shrink:0}
+.sec-body{overflow:hidden}
+section.is-collapsed .sec-body{display:none}
+.item{padding:15px 18px;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.item-top{display:flex;align-items:baseline;gap:9px;margin-bottom:5px}
+.num{font-size:11px;font-weight:750;color:#fff;background:var(--ink3);width:19px;height:19px;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;line-height:1}
+.item h3{margin:0;font-size:15px;font-weight:680;line-height:1.5}
+.item p{margin:0 0 8px 28px;color:var(--ink2);font-size:13.5px;line-height:1.75}
+.src{margin-left:28px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.src a{font-size:12px;color:var(--accent);text-decoration:none;font-weight:650;border-bottom:1px solid rgba(29,78,216,.25);padding-bottom:1px}
+.tag{font-size:11px;color:var(--ink3)}
+.missing{margin:0 18px 16px;padding:10px 12px;border:1px dashed #d7deea;border-radius:10px;background:#f8fafc;color:var(--ink3);font-size:12px;line-height:1.65}
+footer{margin:22px 14px 0;padding:16px 18px;background:#e9eef6;border-radius:12px;color:var(--ink2);font-size:12px;line-height:1.75}
+footer strong{color:var(--ink)}
+@media(max-width:480px){header{padding:24px 18px 22px}h1{font-size:22px}.item{padding:13px 14px}.item p,.src{margin-left:0}.sec-head{padding:12px 14px}.en{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">DAILY GLOBAL BRIEFING</div>
+  <h1>每日全球要闻简报</h1>
+  <div class="date" id="briefDate">统计窗口：2026-12-28 15:00 至 2026-12-29 15:10（北京时间，手动触发滚动约24小时）</div>
+  <div class="meta" id="briefMeta"><span>8 个领域</span><span>共 24 条</span><span>客观摘报</span><span>不含评论</span><span>附原文链接</span></div>
+</header>
+<nav id="nav"><a href="#ai">AI</a>
+<a href="#tech">科技</a>
+<a href="#military">军事</a>
+<a href="#politics">政治</a>
+<a href="#finance">财经</a>
+<a href="#film">影视</a>
+<a href="#sports">体育</a>
+<a href="#music">音乐</a></nav>
+<div class="filter-bar" id="filterBar" role="tablist" aria-label="按领域筛选"></div>
+<div class="toolbar">
+  <label for="dateSelect">历史存档</label>
+  <select id="dateSelect" aria-label="选择日期"></select>
+  <input id="searchInput" type="search" placeholder="搜索标题、主体、来源或关键词" aria-label="搜索简报">
+  <button id="toggleAll" type="button">全部收起</button>
+  <span id="status">本地存档已加载</span>
+</div>
+<main id="content"><section id="ai"><div class="sec-head"><span class="dot"></span><h2>AI</h2><span class="en">Artificial Intelligence</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">1</span><h3>智平方发布并开源类脑具身大模型 AlphaBrain 2.0</h3></div>
+<p>12月29日，智平方（AI2Robotics）发布类脑架构具身智能大模型 AlphaBrain 2.0 技术报告并同步开源。据介绍，该模型可与通用大模型协同工作，也可独立完成任务；公司披露其整体错误率较上一代下降40%。</p>
+<div class="src">
+<span class="tag">2026-12-29 14:37 · 第一财经</span>
+<a href="https://www.yicai.com/news/103511599.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">2</span><h3>智元发布超拟人机器人 NORA，全身集成103个自由度</h3></div>
+<p>12月29日，智元机器人（AGIBOT）发布超拟人高阶智能机器人 NORA（中文名诺拉），定位“具身偶像”，商用版预计2027年推出。据介绍，NORA 身高174厘米、体重49公斤，集成103个自由度，搭载 AGILE 全身协同运控、WITA-Omni 全模态交互与 GO-3 作业智能三项能力，面向文娱、零售等场景。</p>
+<div class="src">
+<span class="tag">2026-12-29 14:48 · 界面新闻</span>
+<a href="https://m.jiemian.com/article/15500397.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">3</span><h3>媒体报道称 OpenAI 年化营收约500亿美元、增速放缓</h3></div>
+<p>据中国证券报12月29日转引媒体报道，自2026年夏季年化收入达到500亿美元后，OpenAI 收入增速持续放缓；截至11月底其年化营收约为500亿美元，与9月底大致持平，较公司第四季度内部预期低近20%。</p>
+<div class="src">
+<span class="tag">2026-12-29 07:34 · 中国证券报（今日头条转载）</span>
+<a href="http://m.toutiao.com/group/7724502449133748799/" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="tech"><div class="sec-head"><span class="dot"></span><h2>科技</h2><span class="en">Science &amp; Technology</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">4</span><h3>摩尔线程推出具身智能全栈平台 MT LambdaX</h3></div>
+<p>12月29日，摩尔线程在 MDC 2026 开发者大会上推出面向物理 AI 的具身智能全栈计算平台 MT LambdaX，并发起成立 LambdaX 伙伴联盟；现场展示搭载 MTT E300 AI 模组的人形机器人及全身运动控制模型 Anchor 1。</p>
+<div class="src">
+<span class="tag">2026-12-29 12:04 · 证券时报·人民财讯（今日头条转载）</span>
+<a href="http://m.toutiao.com/group/7724572042506273314/" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">5</span><h3>星宸科技介绍四款芯片，覆盖电池摄像机、AI眼镜与辅助驾驶</h3></div>
+<p>据新浪财经转引观点网12月28日报道，星宸科技介绍 SSC3108、SSC3010、SAC8905、SCM8006 四款芯片：SSC3108 采用12nm制程，4K录像功耗约451mW、较前代降约31%；SSC3010 将主控、128GB eMMC 与512MB LPDDR4x 集成于7.2×9毫米封装；SAC8905 为 L2 辅助驾驶主控，提供32 TOPS 算力并通过 ASIL-B 认证。</p>
+<div class="src">
+<span class="tag">2026-12-28 19:52 · 新浪财经（转引观点网）</span>
+<a href="https://cj.sina.com.cn/articles/view/1644983660/620c756c02001zj5f" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">6</span><h3>京东在宿迁启用智能体全球运控中心，公布机器人采购计划</h3></div>
+<p>据财联社12月29日报道，京东智能体全球运控中心在江苏宿迁启用，同步落地机器人、无人机、无人车等六个全球运控中心。京东集团 CEO 许冉在2026京东探索者大会上称，未来五年京东将布局80余个机器人产业基地，采购300万台机器人、100万台无人车和10万架无人机。</p>
+<div class="src">
+<span class="tag">2026-12-29 14:45 · 财联社</span>
+<a href="https://www.cls.cn/detail/2575570" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="military"><div class="sec-head"><span class="dot"></span><h2>军事</h2><span class="en">Military</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">7</span><h3>美军对古巴实施精确打击，美方公布行动细节</h3></div>
+<p>据新华社报道，美国总统特朗普12月28日称，美军当天对古巴哈瓦那港军事设施和海军造船厂实施精确打击。美方称行动由美军南方司令部主导、F-35 执行，共投下32枚精确制导炸弹；美国联邦航空管理局发布通告，于美东时间12月28日2时至14时限制美国客机进入相关空域。古巴方面称美方行动侵犯古巴主权和领土完整。</p>
+<div class="src">
+<span class="tag">2026-12-28 17:38 · 新华社</span>
+<a href="https://www2.xinhuanet.com/world/20261228/15141ff5d5b145b4b713c372ca508e6e/c.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">8</span><h3>乌方称首次在实战中使用国产导弹打击俄境内目标</h3></div>
+<p>据《朝鲜日报》12月29日报道，乌克兰总统泽连斯基12月27日称，乌军在对俄罗斯布良斯克州卡拉切夫市一处军工厂的混合打击中使用了多型国产导弹。相关战况为乌方自行通报，报道同时提及俄方对乌能源与交通设施的打击。</p>
+<div class="src">
+<span class="tag">2026-12-29 · 朝鲜日报（英文版）</span>
+<a href="https://www.chosun.com/english/national-en/2026/12/29/AX7E2QNRQVGM5K3L7PZ4Y6B2NI/" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">9</span><h3>俄国防部称打击敖德萨州港口设施及一艘运输船</h3></div>
+<p>据俄罗斯卫星社12月29日报道，俄罗斯国防部通报称，俄军打击了敖德萨州基利亚港用于存放军用物资的港口基础设施，并在敖德萨港西南方向打击一艘用于运输武器弹药的船只。相关战况为俄方自行通报。</p>
+<div class="src">
+<span class="tag">2026-12-29 · 俄罗斯卫星社（据俄国防部通报）</span>
+<a href="https://sputnik.by/20261229/vs-rossii-atakovali-portovuyu-infrastrukturu-i-morskie-suda-ukrainy-1114188713.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="politics"><div class="sec-head"><span class="dot"></span><h2>政治</h2><span class="en">Politics</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">10</span><h3>王毅出席2026年国际形势与中国外交研讨会并作主旨发言</h3></div>
+<p>12月29日，中共中央政治局委员、外交部长王毅在北京出席2026年国际形势与中国外交研讨会开幕式并作主旨发言，列举全年外交工作七项亮点，包括中美元首四度会晤、APEC 深圳会议、中俄美元首会晤、四大全球倡议落地等。</p>
+<div class="src">
+<span class="tag">2026-12-29 13:24 · 中华人民共和国外交部</span>
+<a href="https://www.mfa.gov.cn/wjbzhd/202612/t20261229_12087840.shtml" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">11</span><h3>李强在桂林会见柬埔寨首相洪玛奈</h3></div>
+<p>据中国新闻网报道，12月29日，国务院总理李强在广西桂林会见来华出席澜沧江—湄公河合作第五次领导人会议的柬埔寨首相洪玛奈。洪玛奈表示，柬方坚定奉行对华友好政策，恪守一个中国原则，反对“台独”，支持中国实现统一。</p>
+<div class="src">
+<span class="tag">2026-12-29 14:27 · 中国新闻网</span>
+<a href="http://www.chinanews.com.cn/gn/2026/12-29/10756527.shtml" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">12</span><h3>古巴宣布与美国断绝外交关系并请求联合国召开紧急会议</h3></div>
+<p>据中央广电总台国际在线报道，古巴方面12月28日宣布与美国断绝外交关系，并请求联合国安理会和联合国大会就当前局势召开紧急会议。</p>
+<div class="src">
+<span class="tag">2026-12-29 06:31 · 中央广电总台国际在线</span>
+<a href="https://news.cri.cn/2026-12-29/7bca46c4-3954-498a-9711-8a0c4e58c09d.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="finance"><div class="sec-head"><span class="dot"></span><h2>财经</h2><span class="en">Finance</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">13</span><h3>沪深两市成交额突破1万亿元，亚太主要股指收涨</h3></div>
+<p>据财联社12月29日报道，截至当日14时25分，沪深两市成交额突破1万亿元，较上一交易日同期放量超300亿元。亚太市场方面，日经225指数收涨1.35%，报60755.81点；韩国 KOSPI 指数收涨1.93%，报5238.44点。</p>
+<div class="src">
+<span class="tag">2026-12-29 14:32 · 财联社</span>
+<a href="https://www.cls.cn/telegraph" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">14</span><h3>美股三大指数12月28日集体收跌，费城半导体指数上涨</h3></div>
+<p>当地时间12月28日收盘，道琼斯工业平均指数下跌0.11%，报50481.92点；标普500指数下跌0.16%，报7418.97点；纳斯达克综合指数下跌0.38%，报25090.63点；费城半导体指数上涨0.84%。</p>
+<div class="src">
+<span class="tag">2026-12-29 07:34 · 中国证券报（今日头条转载）</span>
+<a href="http://m.toutiao.com/group/7724502449133748799/" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">15</span><h3>国际油价与金价12月28日收盘下跌</h3></div>
+<p>据新华社及市场行情数据，12月28日收盘，纽约商品交易所2月交货的 WTI 原油期货价格下跌1.29%，报每桶79.89美元；伦敦布伦特原油期货价格下跌0.72%，报每桶90.15美元；伦敦现货黄金价格下跌1.14%。</p>
+<div class="src">
+<span class="tag">2026-12-29 07:34 · 中国证券报（今日头条转载，援引新华社）</span>
+<a href="http://m.toutiao.com/group/7724502449133748799/" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="film"><div class="sec-head"><span class="dot"></span><h2>影视</h2><span class="en">Film &amp; TV</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">16</span><h3>2026跨年档预售票房突破6000万元</h3></div>
+<p>据灯塔专业版数据，截至12月29日，12月31日跨年档影片预售票房突破6000万元；《五月天5525大电影：昨日重现》暂居跨年档预售票房首位。</p>
+<div class="src">
+<span class="tag">2026-12-29 14:21 · 灯塔专业版（淘票票官方微博发布）</span>
+<a href="https://m.weibo.cn/detail/5381467527710539" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">17</span><h3>《复仇者联盟5》中国内地累计票房约10.11亿元</h3></div>
+<p>猫眼专业版数据显示，《复仇者联盟5》中国内地累计票房约10.11亿元；12月28日单日票房约973万元，居当日内地票房榜首位。</p>
+<div class="src">
+<span class="tag">2026-12-29 · 猫眼专业版</span>
+<a href="https://m.maoyan.com/asgard/board/1" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">18</span><h3>《复仇者联盟5》连续13天居韩国票房第一</h3></div>
+<p>据韩国电影振兴委员会整合电算网12月29日数据，《复仇者联盟5》12月28日在韩国动员观众90037人次，连续13天位居韩国单日票房第一，累计观众467.7804万人次；报道援引票房统计称其全球累计票房约15.4518亿美元。</p>
+<div class="src">
+<span class="tag">2026-12-29 08:59 · 韩国 IZE（援引 KOFIC 数据）</span>
+<a href="https://www.ize.co.kr/news/articleView.html?idxno=83966" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="sports"><div class="sec-head"><span class="dot"></span><h2>体育</h2><span class="en">Sports</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">19</span><h3>CBA：北京队九连胜，上海队1分险胜新疆队</h3></div>
+<p>据新华社12月28日报道，2026—2027赛季 CBA 常规赛第19轮，北京队以109比76战胜四川队，取得九连胜，战绩为18胜1负；上海队以98比97险胜新疆队，李弘权在比赛剩余6秒时命中关键三分。</p>
+<div class="src">
+<span class="tag">2026-12-28 23:48 · 新华社（英文网）</span>
+<a href="https://english.news.cn/20261228/2c275dff2e8f4db4a71a8ce024d7072f/c.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">20</span><h3>王霜包揽2026赛季女超金球奖与金靴奖</h3></div>
+<p>据新华社报道，12月28日，2026赛季中国足球女子职业联赛颁奖典礼在沈阳举行，武汉车谷江大队球员王霜获得女超联赛金球奖和金靴奖；辽宁沈北禾丰队以39分获得队史首个女超联赛冠军。</p>
+<div class="src">
+<span class="tag">2026-12-29 09:34 · 新华社（新华网客户端）</span>
+<a href="https://app.xinhuanet.com/news/article.html?articleId=202612290395738040fb4be2a9dbbf96f88f81a7" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">21</span><h3>NBA：凯尔特人134比120胜骑士，取得12连胜</h3></div>
+<p>据央视网报道，北京时间12月29日 NBA 常规赛，凯尔特人主场134比120战胜骑士，取得12连胜；普里查德得到28分并命中7记三分，塔图姆22分7助攻，骑士队米切尔、哈登各得24分。</p>
+<div class="src">
+<span class="tag">2026-12-29 11:55 · 央视网体育</span>
+<a href="http://sports.cctv.com/2026/12/29/ARTIxStcQIY27aiYHKH46pDd261229.shtml" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="music"><div class="sec-head"><span class="dot"></span><h2>音乐</h2><span class="en">Music</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">22</span><h3>周深首张全英文专辑《SHEN》上线</h3></div>
+<p>12月29日0时，周深首张全英文录音室专辑《SHEN》在各大音乐平台上线，共收录6首歌曲；专辑由上海劲焱文化传媒与腾讯音乐娱乐集团制作家工作室推出，Cirkut、Jason Evigan 等参与制作，首支歌曲为《Enough》。</p>
+<div class="src">
+<span class="tag">2026-12-29 00:00 · QQ音乐</span>
+<a href="http://y.qq.com/n/ryqq_v2/albumDetail/110739891" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">23</span><h3>周杰伦单曲《摇滚圣徒》定于12月30日上线</h3></div>
+<p>据发行信息，周杰伦单曲《摇滚圣徒》将于12月30日0点在各大数字音乐平台上线，MV 于当日12点首播。</p>
+<div class="src">
+<span class="tag">2026-12-29 14:36 · 周杰伦中文网（微博）</span>
+<a href="https://m.weibo.cn/detail/5381471147919589" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">24</span><h3>张靓颖2026中文专辑《集简》全专上线</h3></div>
+<p>12月28日18时许，张靓颖专辑《集简》全专上线，共收录10首歌曲，由靡之音乐发行；专辑与制作人组合“无实物艺术团”（彭飞、李聪）合作，视觉由陈漫参与拍摄。</p>
+<div class="src">
+<span class="tag">2026-12-28 18:30 · QQ音乐</span>
+<a href="http://y.qq.com/n/ryqq_v2/albumDetail/111063126" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section></main>
+<footer><strong>说明</strong>：本简报仅列统计窗口内事件的时间、主体、关键数据、信源和原文链接，不含评论、点评、影响分析或立场表述。政治与军事类采用权威信源客观陈述；涉及中国主权与领土完整的表述以中国官方口径为准。</footer>
+</div>
+<script id="archive-index" type="application/json">[{"date": "2026-12-29", "title": "每日全球要闻简报", "window_label": "统计窗口：2026-12-28 15:00 至 2026-12-29 15:10（北京时间，手动触发滚动约24小时）", "item_count": 24, "file": "archive/brief-2026-12-29.json", "html": "archive/brief-2026-12-29.html"}]</script>
+<script id="brief-data" type="application/json">{"brief_date": "2026-12-29", "title": "每日全球要闻简报", "window_label": "统计窗口：2026-12-28 15:00 至 2026-12-29 15:10（北京时间，手动触发滚动约24小时）", "window_start": "2026-12-28T15:00:00+08:00", "window_end": "2026-12-29T15:10:00+08:00", "generated_at": "2026-12-29T15:10:00+08:00", "timezone": "Asia/Shanghai", "item_count": 24, "max_per_section": 3, "editorial_rule": "仅客观摘报时间、主体、关键数据、信源与原文链接；不含评论、点评、影响分析或立场表述。政治与军事类采用权威信源并标注各方通报归属；涉及中国主权与领土表述以中国官方口径为准。", "sections": [{"id": "ai", "name": "AI", "en": "Artificial Intelligence", "items": [{"title": "智平方发布并开源类脑具身大模型 AlphaBrain 2.0", "summary": "12月29日，智平方（AI2Robotics）发布类脑架构具身智能大模型 AlphaBrain 2.0 技术报告并同步开源。据介绍，该模型可与通用大模型协同工作，也可独立完成任务；公司披露其整体错误率较上一代下降40%。", "published_at": "2026-12-29 14:37", "source": "第一财经", "url": "https://www.yicai.com/news/103511599.html"}, {"title": "智元发布超拟人机器人 NORA，全身集成103个自由度", "summary": "12月29日，智元机器人（AGIBOT）发布超拟人高阶智能机器人 NORA（中文名诺拉），定位“具身偶像”，商用版预计2027年推出。据介绍，NORA 身高174厘米、体重49公斤，集成103个自由度，搭载 AGILE 全身协同运控、WITA-Omni 全模态交互与 GO-3 作业智能三项能力，面向文娱、零售等场景。", "published_at": "2026-12-29 14:48", "source": "界面新闻", "url": "https://m.jiemian.com/article/15500397.html"}, {"title": "媒体报道称 OpenAI 年化营收约500亿美元、增速放缓", "summary": "据中国证券报12月29日转引媒体报道，自2026年夏季年化收入达到500亿美元后，OpenAI 收入增速持续放缓；截至11月底其年化营收约为500亿美元，与9月底大致持平，较公司第四季度内部预期低近20%。", "published_at": "2026-12-29 07:34", "source": "中国证券报（今日头条转载）", "url": "http://m.toutiao.com/group/7724502449133748799/"}]}, {"id": "tech", "name": "科技", "en": "Science & Technology", "items": [{"title": "摩尔线程推出具身智能全栈平台 MT LambdaX", "summary": "12月29日，摩尔线程在 MDC 2026 开发者大会上推出面向物理 AI 的具身智能全栈计算平台 MT LambdaX，并发起成立 LambdaX 伙伴联盟；现场展示搭载 MTT E300 AI 模组的人形机器人及全身运动控制模型 Anchor 1。", "published_at": "2026-12-29 12:04", "source": "证券时报·人民财讯（今日头条转载）", "url": "http://m.toutiao.com/group/7724572042506273314/"}, {"title": "星宸科技介绍四款芯片，覆盖电池摄像机、AI眼镜与辅助驾驶", "summary": "据新浪财经转引观点网12月28日报道，星宸科技介绍 SSC3108、SSC3010、SAC8905、SCM8006 四款芯片：SSC3108 采用12nm制程，4K录像功耗约451mW、较前代降约31%；SSC3010 将主控、128GB eMMC 与512MB LPDDR4x 集成于7.2×9毫米封装；SAC8905 为 L2 辅助驾驶主控，提供32 TOPS 算力并通过 ASIL-B 认证。", "published_at": "2026-12-28 19:52", "source": "新浪财经（转引观点网）", "url": "https://cj.sina.com.cn/articles/view/1644983660/620c756c02001zj5f"}, {"title": "京东在宿迁启用智能体全球运控中心，公布机器人采购计划", "summary": "据财联社12月29日报道，京东智能体全球运控中心在江苏宿迁启用，同步落地机器人、无人机、无人车等六个全球运控中心。京东集团 CEO 许冉在2026京东探索者大会上称，未来五年京东将布局80余个机器人产业基地，采购300万台机器人、100万台无人车和10万架无人机。", "published_at": "2026-12-29 14:45", "source": "财联社", "url": "https://www.cls.cn/detail/2575570"}]}, {"id": "military", "name": "军事", "en": "Military", "items": [{"title": "美军对古巴实施精确打击，美方公布行动细节", "summary": "据新华社报道，美国总统特朗普12月28日称，美军当天对古巴哈瓦那港军事设施和海军造船厂实施精确打击。美方称行动由美军南方司令部主导、F-35 执行，共投下32枚精确制导炸弹；美国联邦航空管理局发布通告，于美东时间12月28日2时至14时限制美国客机进入相关空域。古巴方面称美方行动侵犯古巴主权和领土完整。", "published_at": "2026-12-28 17:38", "source": "新华社", "url": "https://www2.xinhuanet.com/world/20261228/15141ff5d5b145b4b713c372ca508e6e/c.html"}, {"title": "乌方称首次在实战中使用国产导弹打击俄境内目标", "summary": "据《朝鲜日报》12月29日报道，乌克兰总统泽连斯基12月27日称，乌军在对俄罗斯布良斯克州卡拉切夫市一处军工厂的混合打击中使用了多型国产导弹。相关战况为乌方自行通报，报道同时提及俄方对乌能源与交通设施的打击。", "published_at": "2026-12-29", "source": "朝鲜日报（英文版）", "url": "https://www.chosun.com/english/national-en/2026/12/29/AX7E2QNRQVGM5K3L7PZ4Y6B2NI/"}, {"title": "俄国防部称打击敖德萨州港口设施及一艘运输船", "summary": "据俄罗斯卫星社12月29日报道，俄罗斯国防部通报称，俄军打击了敖德萨州基利亚港用于存放军用物资的港口基础设施，并在敖德萨港西南方向打击一艘用于运输武器弹药的船只。相关战况为俄方自行通报。", "published_at": "2026-12-29", "source": "俄罗斯卫星社（据俄国防部通报）", "url": "https://sputnik.by/20261229/vs-rossii-atakovali-portovuyu-infrastrukturu-i-morskie-suda-ukrainy-1114188713.html"}]}, {"id": "politics", "name": "政治", "en": "Politics", "items": [{"title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言", "summary": "12月29日，中共中央政治局委员、外交部长王毅在北京出席2026年国际形势与中国外交研讨会开幕式并作主旨发言，列举全年外交工作七项亮点，包括中美元首四度会晤、APEC 深圳会议、中俄美元首会晤、四大全球倡议落地等。", "published_at": "2026-12-29 13:24", "source": "中华人民共和国外交部", "url": "https://www.mfa.gov.cn/wjbzhd/202612/t20261229_12087840.shtml"}, {"title": "李强在桂林会见柬埔寨首相洪玛奈", "summary": "据中国新闻网报道，12月29日，国务院总理李强在广西桂林会见来华出席澜沧江—湄公河合作第五次领导人会议的柬埔寨首相洪玛奈。洪玛奈表示，柬方坚定奉行对华友好政策，恪守一个中国原则，反对“台独”，支持中国实现统一。", "published_at": "2026-12-29 14:27", "source": "中国新闻网", "url": "http://www.chinanews.com.cn/gn/2026/12-29/10756527.shtml"}, {"title": "古巴宣布与美国断绝外交关系并请求联合国召开紧急会议", "summary": "据中央广电总台国际在线报道，古巴方面12月28日宣布与美国断绝外交关系，并请求联合国安理会和联合国大会就当前局势召开紧急会议。", "published_at": "2026-12-29 06:31", "source": "中央广电总台国际在线", "url": "https://news.cri.cn/2026-12-29/7bca46c4-3954-498a-9711-8a0c4e58c09d.html"}]}, {"id": "finance", "name": "财经", "en": "Finance", "items": [{"title": "沪深两市成交额突破1万亿元，亚太主要股指收涨", "summary": "据财联社12月29日报道，截至当日14时25分，沪深两市成交额突破1万亿元，较上一交易日同期放量超300亿元。亚太市场方面，日经225指数收涨1.35%，报60755.81点；韩国 KOSPI 指数收涨1.93%，报5238.44点。", "published_at": "2026-12-29 14:32", "source": "财联社", "url": "https://www.cls.cn/telegraph"}, {"title": "美股三大指数12月28日集体收跌，费城半导体指数上涨", "summary": "当地时间12月28日收盘，道琼斯工业平均指数下跌0.11%，报50481.92点；标普500指数下跌0.16%，报7418.97点；纳斯达克综合指数下跌0.38%，报25090.63点；费城半导体指数上涨0.84%。", "published_at": "2026-12-29 07:34", "source": "中国证券报（今日头条转载）", "url": "http://m.toutiao.com/group/7724502449133748799/"}, {"title": "国际油价与金价12月28日收盘下跌", "summary": "据新华社及市场行情数据，12月28日收盘，纽约商品交易所2月交货的 WTI 原油期货价格下跌1.29%，报每桶79.89美元；伦敦布伦特原油期货价格下跌0.72%，报每桶90.15美元；伦敦现货黄金价格下跌1.14%。", "published_at": "2026-12-29 07:34", "source": "中国证券报（今日头条转载，援引新华社）", "url": "http://m.toutiao.com/group/7724502449133748799/"}]}, {"id": "film", "name": "影视", "en": "Film & TV", "items": [{"title": "2026跨年档预售票房突破6000万元", "summary": "据灯塔专业版数据，截至12月29日，12月31日跨年档影片预售票房突破6000万元；《五月天5525大电影：昨日重现》暂居跨年档预售票房首位。", "published_at": "2026-12-29 14:21", "source": "灯塔专业版（淘票票官方微博发布）", "url": "https://m.weibo.cn/detail/5381467527710539"}, {"title": "《复仇者联盟5》中国内地累计票房约10.11亿元", "summary": "猫眼专业版数据显示，《复仇者联盟5》中国内地累计票房约10.11亿元；12月28日单日票房约973万元，居当日内地票房榜首位。", "published_at": "2026-12-29", "source": "猫眼专业版", "url": "https://m.maoyan.com/asgard/board/1"}, {"title": "《复仇者联盟5》连续13天居韩国票房第一", "summary": "据韩国电影振兴委员会整合电算网12月29日数据，《复仇者联盟5》12月28日在韩国动员观众90037人次，连续13天位居韩国单日票房第一，累计观众467.7804万人次；报道援引票房统计称其全球累计票房约15.4518亿美元。", "published_at": "2026-12-29 08:59", "source": "韩国 IZE（援引 KOFIC 数据）", "url": "https://www.ize.co.kr/news/articleView.html?idxno=83966"}]}, {"id": "sports", "name": "体育", "en": "Sports", "items": [{"title": "CBA：北京队九连胜，上海队1分险胜新疆队", "summary": "据新华社12月28日报道，2026—2027赛季 CBA 常规赛第19轮，北京队以109比76战胜四川队，取得九连胜，战绩为18胜1负；上海队以98比97险胜新疆队，李弘权在比赛剩余6秒时命中关键三分。", "published_at": "2026-12-28 23:48", "source": "新华社（英文网）", "url": "https://english.news.cn/20261228/2c275dff2e8f4db4a71a8ce024d7072f/c.html"}, {"title": "王霜包揽2026赛季女超金球奖与金靴奖", "summary": "据新华社报道，12月28日，2026赛季中国足球女子职业联赛颁奖典礼在沈阳举行，武汉车谷江大队球员王霜获得女超联赛金球奖和金靴奖；辽宁沈北禾丰队以39分获得队史首个女超联赛冠军。", "published_at": "2026-12-29 09:34", "source": "新华社（新华网客户端）", "url": "https://app.xinhuanet.com/news/article.html?articleId=202612290395738040fb4be2a9dbbf96f88f81a7"}, {"title": "NBA：凯尔特人134比120胜骑士，取得12连胜", "summary": "据央视网报道，北京时间12月29日 NBA 常规赛，凯尔特人主场134比120战胜骑士，取得12连胜；普里查德得到28分并命中7记三分，塔图姆22分7助攻，骑士队米切尔、哈登各得24分。", "published_at": "2026-12-29 11:55", "source": "央视网体育", "url": "http://sports.cctv.com/2026/12/29/ARTIxStcQIY27aiYHKH46pDd261229.shtml"}]}, {"id": "music", "name": "音乐", "en": "Music", "items": [{"title": "周深首张全英文专辑《SHEN》上线", "summary": "12月29日0时，周深首张全英文录音室专辑《SHEN》在各大音乐平台上线，共收录6首歌曲；专辑由上海劲焱文化传媒与腾讯音乐娱乐集团制作家工作室推出，Cirkut、Jason Evigan 等参与制作，首支歌曲为《Enough》。", "published_at": "2026-12-29 00:00", "source": "QQ音乐", "url": "http://y.qq.com/n/ryqq_v2/albumDetail/110739891"}, {"title": "周杰伦单曲《摇滚圣徒》定于12月30日上线", "summary": "据发行信息，周杰伦单曲《摇滚圣徒》将于12月30日0点在各大数字音乐平台上线，MV 于当日12点首播。", "published_at": "2026-12-29 14:36", "source": "周杰伦中文网（微博）", "url": "https://m.weibo.cn/detail/5381471147919589"}, {"title": "张靓颖2026中文专辑《集简》全专上线", "summary": "12月28日18时许，张靓颖专辑《集简》全专上线，共收录10首歌曲，由靡之音乐发行；专辑与制作人组合“无实物艺术团”（彭飞、李聪）合作，视觉由陈漫参与拍摄。", "published_at": "2026-12-28 18:30", "source": "QQ音乐", "url": "http://y.qq.com/n/ryqq_v2/albumDetail/111063126"}]}]}</script>
+<script>
+(function(){
+  var data=JSON.parse(document.getElementById('brief-data').textContent);
+  var colors={ai:'#3b82f6',tech:'#0ea5e9',military:'#ef4444',politics:'#8b5cf6',finance:'#16a34a',film:'#f59e0b',sports:'#10b981',music:'#ec4899'};
+  var activeDomain='all';
+  var archiveIndex=[];
+  try{archiveIndex=JSON.parse(document.getElementById('archive-index').textContent||'[]');}catch(e){archiveIndex=[];}
+  function el(tag,cls,text){var n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
+  function sync(sec){var b=sec.querySelector('.sec-toggle');var c=sec.classList.contains('is-collapsed');b.textContent=c?'展开':'收起';b.setAttribute('aria-expanded',c?'false':'true');}
+  function refreshAll(){var secs=[].slice.call(document.querySelectorAll('main section'));var all=secs.every(function(s){return s.classList.contains('is-collapsed');});document.getElementById('toggleAll').textContent=all?'全部展开':'全部收起';}
+  function render(issue){
+    document.title='每日全球要闻简报 · '+issue.brief_date;
+    document.getElementById('briefDate').textContent=issue.window_label||'';
+    var meta=document.getElementById('briefMeta');meta.textContent='';
+    [issue.sections.length+' 个领域','共 '+(issue.item_count||0)+' 条','客观摘报','不含评论','附原文链接'].forEach(function(t){meta.appendChild(el('span','',t));});
+    var nav=document.getElementById('nav');nav.textContent='';
+    var main=document.getElementById('content');main.textContent='';var seq=0;
+    issue.sections.forEach(function(s){
+      var a=el('a','',s.name);a.href='#'+s.id;nav.appendChild(a);
+      var sec=el('section');sec.id=s.id;
+      var head=el('div','sec-head');var dot=el('span','dot');dot.style.background=colors[s.id]||'#64748b';head.appendChild(dot);head.appendChild(el('h2','',s.name));head.appendChild(el('span','en',s.en||''));
+      var btn=el('button','sec-toggle','收起');btn.type='button';btn.setAttribute('aria-expanded','true');btn.addEventListener('click',function(){sec.classList.toggle('is-collapsed');sync(sec);refreshAll();});head.appendChild(btn);sec.appendChild(head);
+      var body=el('div','sec-body');
+      (s.items||[]).forEach(function(it){seq++;var item=el('div','item');item.dataset.search=JSON.stringify([it.title,it.summary,it.source,it.published_at].filter(Boolean)).toLowerCase();var top=el('div','item-top');top.appendChild(el('span','num',String(it.num||seq)));top.appendChild(el('h3','',it.title||''));item.appendChild(top);item.appendChild(el('p','',it.summary||''));var src=el('div','src');src.appendChild(el('span','tag',[it.published_at,it.source].filter(Boolean).join(' · ')));if(it.url){var link=el('a','','阅读原文 ↗');link.href=it.url;link.target='_blank';link.rel='noopener';src.appendChild(link);}else{src.appendChild(el('span','tag','原文链接待核验'));}item.appendChild(src);body.appendChild(item);});
+      if(s.missing){var note=el('div','missing',s.missing);body.appendChild(note);}
+      sec.appendChild(body);main.appendChild(sec);
+    });
+    nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){var sec=document.querySelector(a.getAttribute('href'));if(sec){sec.classList.remove('is-collapsed');sync(sec);refreshAll();}});});
+    var filterBar=document.getElementById('filterBar');filterBar.textContent='';
+    [{id:'all',name:'全部'}].concat(issue.sections.map(function(s){return {id:s.id,name:s.name};})).forEach(function(c){
+      var b=el('button','filter-chip'+(c.id===activeDomain?' active':''),c.name);
+      b.type='button';b.setAttribute('data-domain',c.id);
+      b.addEventListener('click',function(){
+        activeDomain=c.id;
+        filterBar.querySelectorAll('.filter-chip').forEach(function(x){x.classList.toggle('active',x===b);});
+        if(c.id!=='all'){var target=document.getElementById(c.id);if(target){target.classList.remove('is-collapsed');sync(target);refreshAll();}}
+        applyFilters();
+      });
+      filterBar.appendChild(b);
+    });
+    refreshAll();
+  }
+  function applyFilters(){
+    var q=(document.getElementById('searchInput').value||'').trim().toLowerCase();
+    var visibleCount=0;
+    document.querySelectorAll('main section').forEach(function(sec){
+      var domainOk=activeDomain==='all'||sec.id===activeDomain;
+      var shown=0;
+      sec.querySelectorAll('.item').forEach(function(item){
+        var hit=!q||(item.dataset.search||'').indexOf(q)>=0;
+        var vis=hit&&domainOk;
+        item.style.display=vis?'':'none';
+        if(vis)shown++;
+      });
+      sec.style.display=(domainOk&&shown)?'':'none';
+      visibleCount+=shown;
+      if(q&&shown&&domainOk){sec.classList.remove('is-collapsed');sync(sec);}
+    });
+    var status=document.getElementById('status');
+    if(q){status.textContent='匹配 '+visibleCount+' 条';}
+    else if(activeDomain!=='all'){var chip=document.querySelector('.filter-chip.active');status.textContent='已筛选：'+(chip?chip.textContent:'');}
+    else{status.textContent='本地存档已加载';}
+  }
+  function fillSelect(current){
+    var sel=document.getElementById('dateSelect');sel.textContent='';
+    archiveIndex.forEach(function(x){var o=el('option','',x.date);o.value=x.date;if(x.date===current)o.selected=true;sel.appendChild(o);});
+    sel.addEventListener('change',function(){
+      var date=sel.value;if(!date||date===current)return;
+      var inArchive=location.pathname.indexOf('/archive/')!==-1;
+      window.location.href=inArchive?('brief-'+date+'.html'):('archive/brief-'+date+'.html');
+    });
+  }
+  document.getElementById('toggleAll').addEventListener('click',function(){var secs=[].slice.call(document.querySelectorAll('main section'));var any=secs.some(function(s){return !s.classList.contains('is-collapsed');});secs.forEach(function(s){s.classList.toggle('is-collapsed',any);sync(s);});refreshAll();});
+  document.getElementById('searchInput').addEventListener('input',applyFilters);
+  render(data);fillSelect(data.brief_date);applyFilters();
+})();
+</script>
+</body>
+</html>
