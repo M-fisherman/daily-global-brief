@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>每日全球要闻简报 · {{BRIEF_DATE}}</title>
+<style>
+:root{--bg:#f4f6f9;--paper:#fff;--ink:#172033;--ink2:#4b586c;--ink3:#8794a8;--line:#e5eaf1;--accent:#1d4ed8;--soft:#eef4ff;--shadow:0 2px 14px rgba(23,32,51,.06)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.72}
+.wrap{max-width:720px;margin:0 auto;padding:0 0 44px}
+header{background:linear-gradient(155deg,#111c33,#1d3d73 58%,#245092);color:#fff;padding:30px 22px 26px}
+.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;opacity:.72;margin-bottom:10px}
+h1{margin:0;font-size:25px;line-height:1.35;font-weight:750}
+.date{margin-top:10px;font-size:13px;opacity:.88}
+.meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.meta span{font-size:11px;line-height:1.4;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.16)}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--ink2);font-size:12px;font-weight:650;padding:5px 12px;border-radius:999px;background:#f1f4f9}
+nav a:active,nav a:hover{background:var(--soft);color:var(--accent)}
+.toolbar{max-width:720px;margin:0 auto;padding:10px 16px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--ink3)}
+select,button{font:inherit}
+select{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 10px;font-size:12px}
+button{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--accent);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer}
+main{padding:16px 14px 0}
+section{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);margin-bottom:16px;overflow:hidden}
+.sec-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);background:#fafbfd}
+.dot{width:8px;height:22px;border-radius:4px;flex:0 0 auto}
+.sec-head h2{margin:0;font-size:16px;font-weight:750}
+.en{font-size:11px;color:var(--ink3);letter-spacing:.08em;margin-left:auto;text-transform:uppercase}
+.sec-toggle{margin-left:8px;flex-shrink:0}
+.sec-body{overflow:hidden}
+section.is-collapsed .sec-body{display:none}
+.item{padding:15px 18px;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.item-top{display:flex;align-items:baseline;gap:9px;margin-bottom:5px}
+.num{font-size:11px;font-weight:750;color:#fff;background:var(--ink3);width:19px;height:19px;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;line-height:1}
+.item h3{margin:0;font-size:15px;font-weight:680;line-height:1.5}
+.item p{margin:0 0 8px 28px;color:var(--ink2);font-size:13.5px;line-height:1.75}
+.src{margin-left:28px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.src a{font-size:12px;color:var(--accent);text-decoration:none;font-weight:650;border-bottom:1px solid rgba(29,78,216,.25);padding-bottom:1px}
+.tag{font-size:11px;color:var(--ink3)}
+footer{margin:22px 14px 0;padding:16px 18px;background:#e9eef6;border-radius:12px;color:var(--ink2);font-size:12px;line-height:1.75}
+footer strong{color:var(--ink)}
+@media(max-width:480px){header{padding:24px 18px 22px}h1{font-size:22px}.item{padding:13px 14px}.item p,.src{margin-left:0}.sec-head{padding:12px 14px}.en{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">DAILY GLOBAL BRIEFING</div>
+  <h1>每日全球要闻简报</h1>
+  <div class="date" id="briefDate">{{WINDOW_LABEL}}</div>
+  <div class="meta" id="briefMeta"><span>{{SECTION_COUNT}} 个领域</span><span>共 {{ITEM_COUNT}} 条</span><span>客观摘报</span><span>不含评论</span><span>附原文链接</span></div>
+</header>
+<nav id="nav">{{NAV_LINKS}}</nav>
+<div class="toolbar">
+  <label for="dateSelect">历史存档</label>
+  <select id="dateSelect" aria-label="选择日期"></select>
+  <button id="toggleAll" type="button">全部收起</button>
+  <span id="status">本地存档已加载</span>
+</div>
+<main id="content">{{SECTIONS_HTML}}</main>
+<footer><strong>说明</strong>：本简报仅列统计窗口内事件的时间、主体、关键数据、信源和原文链接，不含评论、点评、影响分析或立场表述。政治与军事类采用权威信源客观陈述；涉及中国主权与领土完整的表述以中国官方口径为准。</footer>
+</div>
+<script id="brief-data" type="application/json">{{JSON_DATA}}</script>
+<script>
+(function(){
+  var data=JSON.parse(document.getElementById('brief-data').textContent);
+  var colors={ai:'#3b82f6',tech:'#0ea5e9',military:'#ef4444',politics:'#8b5cf6',finance:'#16a34a',film:'#f59e0b',sports:'#10b981',music:'#ec4899'};
+  var archiveIndex=[];
+  try{archiveIndex=JSON.parse(document.getElementById('archive-index').textContent||'[]');}catch(e){archiveIndex=[];}
+  function el(tag,cls,text){var n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
+  function sync(sec){var b=sec.querySelector('.sec-toggle');var c=sec.classList.contains('is-collapsed');b.textContent=c?'展开':'收起';b.setAttribute('aria-expanded',c?'false':'true');}
+  function refreshAll(){var secs=[].slice.call(document.querySelectorAll('main section'));var all=secs.every(function(s){return s.classList.contains('is-collapsed');});document.getElementById('toggleAll').textContent=all?'全部展开':'全部收起';}
+  function render(issue){
+    document.title='每日全球要闻简报 · '+issue.brief_date;
+    document.getElementById('briefDate').textContent=issue.window_label||'';
+    var meta=document.getElementById('briefMeta');meta.textContent='';
+    [issue.sections.length+' 个领域','共 '+(issue.item_count||0)+' 条','客观摘报','不含评论','附原文链接'].forEach(function(t){meta.appendChild(el('span','',t));});
+    var nav=document.getElementById('nav');nav.textContent='';
+    var main=document.getElementById('content');main.textContent='';var seq=0;
+    issue.sections.forEach(function(s){
+      var a=el('a','',s.name);a.href='#'+s.id;nav.appendChild(a);
+      var sec=el('section');sec.id=s.id;
+      var head=el('div','sec-head');var dot=el('span','dot');dot.style.background=colors[s.id]||'#64748b';head.appendChild(dot);head.appendChild(el('h2','',s.name));head.appendChild(el('span','en',s.en||''));
+      var btn=el('button','sec-toggle','收起');btn.type='button';btn.setAttribute('aria-expanded','true');btn.addEventListener('click',function(){sec.classList.toggle('is-collapsed');sync(sec);refreshAll();});head.appendChild(btn);sec.appendChild(head);
+      var body=el('div','sec-body');
+      (s.items||[]).forEach(function(it){seq++;var item=el('div','item');var top=el('div','item-top');top.appendChild(el('span','num',String(it.num||seq)));top.appendChild(el('h3','',it.title||''));item.appendChild(top);item.appendChild(el('p','',it.summary||''));var src=el('div','src');src.appendChild(el('span','tag',[it.published_at,it.source].filter(Boolean).join(' · ')));if(it.url){var link=el('a','','阅读原文 ↗');link.href=it.url;link.target='_blank';link.rel='noopener';src.appendChild(link);}item.appendChild(src);body.appendChild(item);});
+      sec.appendChild(body);main.appendChild(sec);
+    });
+    nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){var sec=document.querySelector(a.getAttribute('href'));if(sec){sec.classList.remove('is-collapsed');sync(sec);refreshAll();}});});
+    refreshAll();
+  }
+  function fillSelect(current){var sel=document.getElementById('dateSelect');sel.textContent='';archiveIndex.forEach(function(x){var o=el('option','',x.date);o.value=x.date;if(x.date===current)o.selected=true;sel.appendChild(o);});sel.addEventListener('change',function(){location.href='?date='+encodeURIComponent(sel.value);});}
+  document.getElementById('toggleAll').addEventListener('click',function(){var secs=[].slice.call(document.querySelectorAll('main section'));var any=secs.some(function(s){return !s.classList.contains('is-collapsed');});secs.forEach(function(s){s.classList.toggle('is-collapsed',any);sync(s);});refreshAll();});
+  render(data);fillSelect(data.brief_date);
+})();
+</script>
+<script id="archive-index" type="application/json">[]</script>
+</body>
+</html>
