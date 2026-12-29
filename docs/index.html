@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>每日全球要闻简报 · {{BRIEF_DATE}}</title>
+<title>每日全球要闻简报 · 2026-12-29</title>
 <style>
 :root{--bg:#f4f6f9;--paper:#fff;--ink:#172033;--ink2:#4b586c;--ink3:#8794a8;--line:#e5eaf1;--accent:#1d4ed8;--soft:#eef4ff;--shadow:0 2px 14px rgba(23,32,51,.06)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -21,8 +21,9 @@ nav::-webkit-scrollbar{display:none}
 nav a{flex:0 0 auto;text-decoration:none;color:var(--ink2);font-size:12px;font-weight:650;padding:5px 12px;border-radius:999px;background:#f1f4f9}
 nav a:active,nav a:hover{background:var(--soft);color:var(--accent)}
 .toolbar{max-width:720px;margin:0 auto;padding:10px 16px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--ink3)}
-select,button{font:inherit}
-select{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 10px;font-size:12px}
+select,button,input{font:inherit}
+select,input{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 10px;font-size:12px}
+#searchInput{min-width:190px;flex:1 1 220px}
 button{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--accent);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer}
 main{padding:16px 14px 0}
 section{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);margin-bottom:16px;overflow:hidden}
@@ -42,6 +43,7 @@ section.is-collapsed .sec-body{display:none}
 .src{margin-left:28px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .src a{font-size:12px;color:var(--accent);text-decoration:none;font-weight:650;border-bottom:1px solid rgba(29,78,216,.25);padding-bottom:1px}
 .tag{font-size:11px;color:var(--ink3)}
+.missing{margin:0 18px 16px;padding:10px 12px;border:1px dashed #d7deea;border-radius:10px;background:#f8fafc;color:var(--ink3);font-size:12px;line-height:1.65}
 footer{margin:22px 14px 0;padding:16px 18px;background:#e9eef6;border-radius:12px;color:var(--ink2);font-size:12px;line-height:1.75}
 footer strong{color:var(--ink)}
 @media(max-width:480px){header{padding:24px 18px 22px}h1{font-size:22px}.item{padding:13px 14px}.item p,.src{margin-left:0}.sec-head{padding:12px 14px}.en{display:none}}
@@ -52,20 +54,183 @@ footer strong{color:var(--ink)}
 <header>
   <div class="kicker">DAILY GLOBAL BRIEFING</div>
   <h1>每日全球要闻简报</h1>
-  <div class="date" id="briefDate">{{WINDOW_LABEL}}</div>
-  <div class="meta" id="briefMeta"><span>{{SECTION_COUNT}} 个领域</span><span>共 {{ITEM_COUNT}} 条</span><span>客观摘报</span><span>不含评论</span><span>附原文链接</span></div>
+  <div class="date" id="briefDate">统计窗口：2026-12-28 09:00 至 2026-12-29 09:00（北京时间）</div>
+  <div class="meta" id="briefMeta"><span>8 个领域</span><span>共 20 条</span><span>客观摘报</span><span>不含评论</span><span>附原文链接</span></div>
 </header>
-<nav id="nav">{{NAV_LINKS}}</nav>
+<nav id="nav"><a href="#ai">AI</a>
+<a href="#tech">科技</a>
+<a href="#military">军事</a>
+<a href="#politics">政治</a>
+<a href="#finance">财经</a>
+<a href="#film">影视</a>
+<a href="#sports">体育</a>
+<a href="#music">音乐</a></nav>
 <div class="toolbar">
   <label for="dateSelect">历史存档</label>
   <select id="dateSelect" aria-label="选择日期"></select>
+  <input id="searchInput" type="search" placeholder="搜索标题、主体、来源或关键词" aria-label="搜索简报">
   <button id="toggleAll" type="button">全部收起</button>
   <span id="status">本地存档已加载</span>
 </div>
-<main id="content">{{SECTIONS_HTML}}</main>
+<main id="content"><section id="ai"><div class="sec-head"><span class="dot"></span><h2>AI</h2><span class="en">Artificial Intelligence</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">1</span><h3>国家数据局公布日均词元调用量</h3></div>
+<p>国家数据局披露，截至 2026 年 11 月底，中国日均词元调用量超过 1200 万亿；2024 年初为 1000 亿，2026 年 6 月为 500 万亿。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 新华财经</span>
+<a href="https://finance.eastmoney.com/a/202612283965360481.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">2</span><h3>SK 海力士宣布 HBM4E 开发完成并提前量产</h3></div>
+<p>SK 海力士称，HBM4E 引脚速率达到 16 Gbps 以上，能效提升 20% 以上。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 新华财经</span>
+<a href="https://finance.eastmoney.com/a/202612283965360481.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">3</span><h3>地平线与比亚迪签署五年战略合作协议</h3></div>
+<p>比亚迪拟以每股 3.439 港元认购约 1.134 亿股，认购金额约 3.9 亿港元；地平线同时向比亚迪发行约 0.929 亿份认股权证。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 新华财经</span>
+<a href="https://finance.eastmoney.com/a/202612283965360481.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="tech"><div class="sec-head"><span class="dot"></span><h2>科技</h2><span class="en">Science &amp; Technology</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">4</span><h3>快舟十二号一级发动机系统试车成功</h3></div>
+<p>快舟航天空间科技有限公司称，试验过程中发动机工作正常，传感器数据采集正常；火箭近地轨道运载能力不低于 10 吨，计划 2027 年首飞。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 快舟航天空间科技有限公司</span>
+<a href="https://m.weibo.cn/detail/5381082343277184" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">5</span><h3>欧洲“织女星-C”发射 6 颗雷达卫星</h3></div>
+<p>欧洲航天局称，6 颗意大利 IRIDE 星座 Nimbus 合成孔径雷达卫星被部署至约 550 公里轨道，IRIDE 星座在轨卫星总数达到 45 颗。</p>
+<div class="src">
+<span class="tag">2026-12-29 · 新华社</span>
+<a href="https://36kr.com/newsflashes/4132685620422149" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">6</span><h3>黄河旋风 12 英寸金刚石热沉片研制成功</h3></div>
+<p>新华财经报道，公司已研制成功 12 英寸金刚石热沉片，8 英寸产品良品率超过 90%。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 新华财经</span>
+<a href="http://www.cnfin.com/?q=%E7%96%AF%E7%8B%82%EF%BC%81%E4%B9%A0%E9%85%92%E5%80%9F%E5%A3%B3%E6%A6%82%E5%BF%B5%E7%82%92%E4%B8%8D%E5%81%9C%EF%BC%81%E8%B4%B5%E7%BB%93%E8%82%A1%E4%BB%A32%E8%B7%8C%E5%81%9C%EF%BC%8C%E8%B4%B5%E5%B9%BF%E7%BD%91%E7%BB%9C2%E6%B6%A8%E5%81%9C%E6%8E%A5%E5%8A%9B" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="military"><div class="sec-head"><span class="dot"></span><h2>军事</h2><span class="en">Military</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">7</span><h3>美军对古巴实施精确打击</h3></div>
+<p>美方称行动于当地时间 12 月 28 日凌晨实施，4 架 F-35A 投下小直径炸弹；美方称目标包括哈瓦那港军事设施和海军造船厂。古巴方面称美方行动侵犯古巴主权和领土完整。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 新华社</span>
+<a href="http://www.xinhuanet.com/world/20261228/15141ff5d5b145b4b713c372ca508e6e/c.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">8</span><h3>古巴宣布与美国断绝外交关系</h3></div>
+<p>古巴外长罗德里格斯 12 月 28 日宣布，美国外交人员必须立即撤离古巴领土。</p>
+<div class="src">
+<span class="tag">2026-12-29 · 新华社</span>
+<a href="http://m.toutiao.com/group/7724506771221496346/" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="politics"><div class="sec-head"><span class="dot"></span><h2>政治</h2><span class="en">Politics</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">9</span><h3>塞尔维亚选举委员会公布初步计票结果</h3></div>
+<p>萨伊契奇获得 84.82% 的选票，在首轮投票中胜出；初步统计覆盖 99.13% 的投票站。</p>
+<div class="src">
+<span class="tag">2026-12-29 · 新华社</span>
+<a href="http://news.china.com.cn/2026-12/29/content_118831713.shtml" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">10</span><h3>中国人民银行法修订草案提请三审</h3></div>
+<p>草案三审稿拟增加宏观审慎管理目标，完善中国人民银行职责，并增加打击非法从事信用评级、银行间债券市场、货币市场等非法金融活动的规定。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 央视新闻</span>
+<a href="https://www.cls.cn/subject/1350" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="finance"><div class="sec-head"><span class="dot"></span><h2>财经</h2><span class="en">Finance</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">11</span><h3>国务院关税税则委员会公布 2027 年关税调整方案</h3></div>
+<p>自 2027 年 1 月 1 日起，中国将对 936 项商品实施低于最惠国税率的进口暂定税率。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 新华社</span>
+<a href="http://m.toutiao.com/group/7724506771221496346/" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">12</span><h3>国家外汇管理局公布 11 月外汇市场交易数据</h3></div>
+<p>2026 年 11 月，中国外汇市场成交 32.27 万亿元人民币，等值 4.81 万亿美元；1—11 月累计成交 294.50 万亿元人民币，等值 43.14 万亿美元。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 国家外汇管理局</span>
+<a href="http://www.safe.gov.cn/internet_app/search?df=2026-12-22&amp;dt=2026-12-28&amp;order=releasetime&amp;p=1" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="film"><div class="sec-head"><span class="dot"></span><h2>影视</h2><span class="en">Film &amp; TV</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">13</span><h3>2026 年贺岁档票房突破 17 亿元</h3></div>
+<p>据灯塔专业版，截至 12 月 28 日，2026 年贺岁档总票房含预售突破 17 亿元；《复仇者联盟 5》《悲惨世界》《王俊凯“当·潮汐漫溢”演唱会》暂列前三。</p>
+<div class="src">
+<span class="tag">2026-12-29 · 北京日报、首都之窗</span>
+<a href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261229_5025443.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">14</span><h3>《复仇者联盟 5》北美次周末票房约 1.18 亿美元</h3></div>
+<p>据片方估算，影片北美次周末票房约 1.18 亿美元，北美累计约 6.372 亿美元，全球累计约 15.45 亿美元。</p>
+<div class="src">
+<span class="tag">2026-12-28 · Media Play News</span>
+<a href="https://www.mediaplaynews.com/author/egruenwedel/" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="sports"><div class="sec-head"><span class="dot"></span><h2>体育</h2><span class="en">Sports</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">15</span><h3>王霜包揽 2026 赛季女超金球奖和金靴奖</h3></div>
+<p>2026 赛季女子职业联赛颁奖典礼于 12 月 28 日在沈阳举行。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 咪咕体育</span>
+<a href="https://www.sina.cn/media/6320391439" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">16</span><h3>澳大利亚足协宣布波波维奇离任</h3></div>
+<p>澳大利亚足协 12 月 28 日称，托尼·波波维奇将离开澳大利亚男足主教练岗位，转投俱乐部足球；其执教 26 场取得 12 胜 7 平。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 新华社</span>
+<a href="https://english.news.cn/20261228/71157f2f5c074213b026ed918301fb0d/c.html" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">17</span><h3>曼联 2:0 战胜诺丁汉森林</h3></div>
+<p>蒂莱曼斯和拉什福德进球，曼联暂时脱离英超降级区。</p>
+<div class="src">
+<span class="tag">2026-12-28 · France 24</span>
+<a href="https://www.france24.com/fr/sports/20261228-pau-champion-automne-wemby-blessure-manchester-united-premier-league" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section>
+<section id="music"><div class="sec-head"><span class="dot"></span><h2>音乐</h2><span class="en">Music</span><button class="sec-toggle" type="button" aria-expanded="true">收起</button></div><div class="sec-body">
+<div class="item">
+<div class="item-top"><span class="num">18</span><h3>张靓颖专辑《集简》上线</h3></div>
+<p>腾讯音乐娱乐集团称，专辑于 12 月 28 日在 QQ 音乐、酷狗音乐、酷我音乐上线。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 腾讯音乐娱乐集团</span>
+<a href="https://www.sina.cn/media/6604869546" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">19</span><h3>周深首张全英文专辑《SHEN》上线</h3></div>
+<p>周深工作室称，专辑于 12 月 29 日 0 点上线，制作人包括 Cirkut、Jason Evigan 等。</p>
+<div class="src">
+<span class="tag">2026-12-29 · 周深工作室</span>
+<a href="https://sina.cn/media/7478855230" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+<div class="item">
+<div class="item-top"><span class="num">20</span><h3>李宇春新专辑《燃烧》公布发行时间</h3></div>
+<p>腾讯音乐娱乐集团称，专辑将于 2027 年 1 月 1 日 0 点开启预售，1 月 8 日 10 点正式上线。</p>
+<div class="src">
+<span class="tag">2026-12-28 · 腾讯音乐娱乐集团</span>
+<a href="https://www.sina.cn/media/6604869546" target="_blank" rel="noopener">阅读原文 ↗</a>
+</div></div>
+</div></section></main>
 <footer><strong>说明</strong>：本简报仅列统计窗口内事件的时间、主体、关键数据、信源和原文链接，不含评论、点评、影响分析或立场表述。政治与军事类采用权威信源客观陈述；涉及中国主权与领土完整的表述以中国官方口径为准。</footer>
 </div>
-<script id="brief-data" type="application/json">{{JSON_DATA}}</script>
+<script id="brief-data" type="application/json">{"brief_date": "2026-12-29", "title": "每日全球要闻简报", "window_label": "统计窗口：2026-12-28 09:00 至 2026-12-29 09:00（北京时间）", "item_count": 20, "sections": [{"id": "ai", "name": "AI", "en": "Artificial Intelligence", "items": [{"title": "国家数据局公布日均词元调用量", "summary": "国家数据局披露，截至 2026 年 11 月底，中国日均词元调用量超过 1200 万亿；2024 年初为 1000 亿，2026 年 6 月为 500 万亿。", "published_at": "2026-12-28", "source": "新华财经", "url": "https://finance.eastmoney.com/a/202612283965360481.html"}, {"title": "SK 海力士宣布 HBM4E 开发完成并提前量产", "summary": "SK 海力士称，HBM4E 引脚速率达到 16 Gbps 以上，能效提升 20% 以上。", "published_at": "2026-12-28", "source": "新华财经", "url": "https://finance.eastmoney.com/a/202612283965360481.html"}, {"title": "地平线与比亚迪签署五年战略合作协议", "summary": "比亚迪拟以每股 3.439 港元认购约 1.134 亿股，认购金额约 3.9 亿港元；地平线同时向比亚迪发行约 0.929 亿份认股权证。", "published_at": "2026-12-28", "source": "新华财经", "url": "https://finance.eastmoney.com/a/202612283965360481.html"}]}, {"id": "tech", "name": "科技", "en": "Science & Technology", "items": [{"title": "快舟十二号一级发动机系统试车成功", "summary": "快舟航天空间科技有限公司称，试验过程中发动机工作正常，传感器数据采集正常；火箭近地轨道运载能力不低于 10 吨，计划 2027 年首飞。", "published_at": "2026-12-28", "source": "快舟航天空间科技有限公司", "url": "https://m.weibo.cn/detail/5381082343277184"}, {"title": "欧洲“织女星-C”发射 6 颗雷达卫星", "summary": "欧洲航天局称，6 颗意大利 IRIDE 星座 Nimbus 合成孔径雷达卫星被部署至约 550 公里轨道，IRIDE 星座在轨卫星总数达到 45 颗。", "published_at": "2026-12-29", "source": "新华社", "url": "https://36kr.com/newsflashes/4132685620422149"}, {"title": "黄河旋风 12 英寸金刚石热沉片研制成功", "summary": "新华财经报道，公司已研制成功 12 英寸金刚石热沉片，8 英寸产品良品率超过 90%。", "published_at": "2026-12-28", "source": "新华财经", "url": "http://www.cnfin.com/?q=%E7%96%AF%E7%8B%82%EF%BC%81%E4%B9%A0%E9%85%92%E5%80%9F%E5%A3%B3%E6%A6%82%E5%BF%B5%E7%82%92%E4%B8%8D%E5%81%9C%EF%BC%81%E8%B4%B5%E7%BB%93%E8%82%A1%E4%BB%A32%E8%B7%8C%E5%81%9C%EF%BC%8C%E8%B4%B5%E5%B9%BF%E7%BD%91%E7%BB%9C2%E6%B6%A8%E5%81%9C%E6%8E%A5%E5%8A%9B"}]}, {"id": "military", "name": "军事", "en": "Military", "items": [{"title": "美军对古巴实施精确打击", "summary": "美方称行动于当地时间 12 月 28 日凌晨实施，4 架 F-35A 投下小直径炸弹；美方称目标包括哈瓦那港军事设施和海军造船厂。古巴方面称美方行动侵犯古巴主权和领土完整。", "published_at": "2026-12-28", "source": "新华社", "url": "http://www.xinhuanet.com/world/20261228/15141ff5d5b145b4b713c372ca508e6e/c.html"}, {"title": "古巴宣布与美国断绝外交关系", "summary": "古巴外长罗德里格斯 12 月 28 日宣布，美国外交人员必须立即撤离古巴领土。", "published_at": "2026-12-29", "source": "新华社", "url": "http://m.toutiao.com/group/7724506771221496346/"}], "missing": "本期未核验到第 3 条符合来源要求的事件，未以旧闻、预测或无链接传闻补足。"}, {"id": "politics", "name": "政治", "en": "Politics", "items": [{"title": "塞尔维亚选举委员会公布初步计票结果", "summary": "萨伊契奇获得 84.82% 的选票，在首轮投票中胜出；初步统计覆盖 99.13% 的投票站。", "published_at": "2026-12-29", "source": "新华社", "url": "http://news.china.com.cn/2026-12/29/content_118831713.shtml"}, {"title": "中国人民银行法修订草案提请三审", "summary": "草案三审稿拟增加宏观审慎管理目标，完善中国人民银行职责，并增加打击非法从事信用评级、银行间债券市场、货币市场等非法金融活动的规定。", "published_at": "2026-12-28", "source": "央视新闻", "url": "https://www.cls.cn/subject/1350"}], "missing": "本期未核验到第 3 条符合来源要求的事件，未以旧闻、预测或无链接传闻补足。"}, {"id": "finance", "name": "财经", "en": "Finance", "items": [{"title": "国务院关税税则委员会公布 2027 年关税调整方案", "summary": "自 2027 年 1 月 1 日起，中国将对 936 项商品实施低于最惠国税率的进口暂定税率。", "published_at": "2026-12-28", "source": "新华社", "url": "http://m.toutiao.com/group/7724506771221496346/"}, {"title": "国家外汇管理局公布 11 月外汇市场交易数据", "summary": "2026 年 11 月，中国外汇市场成交 32.27 万亿元人民币，等值 4.81 万亿美元；1—11 月累计成交 294.50 万亿元人民币，等值 43.14 万亿美元。", "published_at": "2026-12-28", "source": "国家外汇管理局", "url": "http://www.safe.gov.cn/internet_app/search?df=2026-12-22&dt=2026-12-28&order=releasetime&p=1"}], "missing": "本期未核验到第 3 条符合来源要求的事件，未以旧闻、预测或无链接传闻补足。"}, {"id": "film", "name": "影视", "en": "Film & TV", "items": [{"title": "2026 年贺岁档票房突破 17 亿元", "summary": "据灯塔专业版，截至 12 月 28 日，2026 年贺岁档总票房含预售突破 17 亿元；《复仇者联盟 5》《悲惨世界》《王俊凯“当·潮汐漫溢”演唱会》暂列前三。", "published_at": "2026-12-29", "source": "北京日报、首都之窗", "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261229_5025443.html"}, {"title": "《复仇者联盟 5》北美次周末票房约 1.18 亿美元", "summary": "据片方估算，影片北美次周末票房约 1.18 亿美元，北美累计约 6.372 亿美元，全球累计约 15.45 亿美元。", "published_at": "2026-12-28", "source": "Media Play News", "url": "https://www.mediaplaynews.com/author/egruenwedel/"}], "missing": "2027 贺岁档片单发布会已有检索线索，但未取得可直接访问的原文链接，本期不计入正式条目。"}, {"id": "sports", "name": "体育", "en": "Sports", "items": [{"title": "王霜包揽 2026 赛季女超金球奖和金靴奖", "summary": "2026 赛季女子职业联赛颁奖典礼于 12 月 28 日在沈阳举行。", "published_at": "2026-12-28", "source": "咪咕体育", "url": "https://www.sina.cn/media/6320391439"}, {"title": "澳大利亚足协宣布波波维奇离任", "summary": "澳大利亚足协 12 月 28 日称，托尼·波波维奇将离开澳大利亚男足主教练岗位，转投俱乐部足球；其执教 26 场取得 12 胜 7 平。", "published_at": "2026-12-28", "source": "新华社", "url": "https://english.news.cn/20261228/71157f2f5c074213b026ed918301fb0d/c.html"}, {"title": "曼联 2:0 战胜诺丁汉森林", "summary": "蒂莱曼斯和拉什福德进球，曼联暂时脱离英超降级区。", "published_at": "2026-12-28", "source": "France 24", "url": "https://www.france24.com/fr/sports/20261228-pau-champion-automne-wemby-blessure-manchester-united-premier-league"}]}, {"id": "music", "name": "音乐", "en": "Music", "items": [{"title": "张靓颖专辑《集简》上线", "summary": "腾讯音乐娱乐集团称，专辑于 12 月 28 日在 QQ 音乐、酷狗音乐、酷我音乐上线。", "published_at": "2026-12-28", "source": "腾讯音乐娱乐集团", "url": "https://www.sina.cn/media/6604869546"}, {"title": "周深首张全英文专辑《SHEN》上线", "summary": "周深工作室称，专辑于 12 月 29 日 0 点上线，制作人包括 Cirkut、Jason Evigan 等。", "published_at": "2026-12-29", "source": "周深工作室", "url": "https://sina.cn/media/7478855230"}, {"title": "李宇春新专辑《燃烧》公布发行时间", "summary": "腾讯音乐娱乐集团称，专辑将于 2027 年 1 月 1 日 0 点开启预售，1 月 8 日 10 点正式上线。", "published_at": "2026-12-28", "source": "腾讯音乐娱乐集团", "url": "https://www.sina.cn/media/6604869546"}]}]}</script>
 <script>
 (function(){
   var data=JSON.parse(document.getElementById('brief-data').textContent);
@@ -88,7 +253,8 @@ footer strong{color:var(--ink)}
       var head=el('div','sec-head');var dot=el('span','dot');dot.style.background=colors[s.id]||'#64748b';head.appendChild(dot);head.appendChild(el('h2','',s.name));head.appendChild(el('span','en',s.en||''));
       var btn=el('button','sec-toggle','收起');btn.type='button';btn.setAttribute('aria-expanded','true');btn.addEventListener('click',function(){sec.classList.toggle('is-collapsed');sync(sec);refreshAll();});head.appendChild(btn);sec.appendChild(head);
       var body=el('div','sec-body');
-      (s.items||[]).forEach(function(it){seq++;var item=el('div','item');var top=el('div','item-top');top.appendChild(el('span','num',String(it.num||seq)));top.appendChild(el('h3','',it.title||''));item.appendChild(top);item.appendChild(el('p','',it.summary||''));var src=el('div','src');src.appendChild(el('span','tag',[it.published_at,it.source].filter(Boolean).join(' · ')));if(it.url){var link=el('a','','阅读原文 ↗');link.href=it.url;link.target='_blank';link.rel='noopener';src.appendChild(link);}item.appendChild(src);body.appendChild(item);});
+      (s.items||[]).forEach(function(it){seq++;var item=el('div','item');item.dataset.search=JSON.stringify([it.title,it.summary,it.source,it.published_at].filter(Boolean)).toLowerCase();var top=el('div','item-top');top.appendChild(el('span','num',String(it.num||seq)));top.appendChild(el('h3','',it.title||''));item.appendChild(top);item.appendChild(el('p','',it.summary||''));var src=el('div','src');src.appendChild(el('span','tag',[it.published_at,it.source].filter(Boolean).join(' · ')));if(it.url){var link=el('a','','阅读原文 ↗');link.href=it.url;link.target='_blank';link.rel='noopener';src.appendChild(link);}else{src.appendChild(el('span','tag','原文链接待核验'));}item.appendChild(src);body.appendChild(item);});
+      if(s.missing){var note=el('div','missing',s.missing);body.appendChild(note);}
       sec.appendChild(body);main.appendChild(sec);
     });
     nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){var sec=document.querySelector(a.getAttribute('href'));if(sec){sec.classList.remove('is-collapsed');sync(sec);refreshAll();}});});
@@ -96,9 +262,25 @@ footer strong{color:var(--ink)}
   }
   function fillSelect(current){var sel=document.getElementById('dateSelect');sel.textContent='';archiveIndex.forEach(function(x){var o=el('option','',x.date);o.value=x.date;if(x.date===current)o.selected=true;sel.appendChild(o);});sel.addEventListener('change',function(){location.href='?date='+encodeURIComponent(sel.value);});}
   document.getElementById('toggleAll').addEventListener('click',function(){var secs=[].slice.call(document.querySelectorAll('main section'));var any=secs.some(function(s){return !s.classList.contains('is-collapsed');});secs.forEach(function(s){s.classList.toggle('is-collapsed',any);sync(s);});refreshAll();});
+  document.getElementById('searchInput').addEventListener('input',function(e){
+    var q=(e.target.value||'').trim().toLowerCase();
+    var visibleCount=0;
+    document.querySelectorAll('main section').forEach(function(sec){
+      var shown=0;
+      sec.querySelectorAll('.item').forEach(function(item){
+        var hit=!q||(item.dataset.search||'').indexOf(q)>=0;
+        item.style.display=hit?'':'none';
+        if(hit)shown++;
+      });
+      sec.style.display=shown?'':'none';
+      visibleCount+=shown;
+      if(q&&shown){sec.classList.remove('is-collapsed');sync(sec);}
+    });
+    document.getElementById('status').textContent=q?('匹配 '+visibleCount+' 条'):'本地存档已加载';
+  });
   render(data);fillSelect(data.brief_date);
 })();
 </script>
-<script id="archive-index" type="application/json">[]</script>
+<script id="archive-index" type="application/json">[{"date": "2026-12-29", "title": "每日全球要闻简报", "window_label": "统计窗口：2026-12-28 09:00 至 2026-12-29 09:00（北京时间）", "item_count": 20, "file": "archive/brief-2026-12-29.json", "html": "archive/brief-2026-12-29.html"}]</script>
 </body>
 </html>

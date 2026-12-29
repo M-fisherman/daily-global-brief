@@ -21,8 +21,9 @@ nav::-webkit-scrollbar{display:none}
 nav a{flex:0 0 auto;text-decoration:none;color:var(--ink2);font-size:12px;font-weight:650;padding:5px 12px;border-radius:999px;background:#f1f4f9}
 nav a:active,nav a:hover{background:var(--soft);color:var(--accent)}
 .toolbar{max-width:720px;margin:0 auto;padding:10px 16px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--ink3)}
-select,button{font:inherit}
-select{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 10px;font-size:12px}
+select,button,input{font:inherit}
+select,input{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 10px;font-size:12px}
+#searchInput{min-width:190px;flex:1 1 220px}
 button{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--accent);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer}
 main{padding:16px 14px 0}
 section{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);margin-bottom:16px;overflow:hidden}
@@ -42,6 +43,7 @@ section.is-collapsed .sec-body{display:none}
 .src{margin-left:28px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .src a{font-size:12px;color:var(--accent);text-decoration:none;font-weight:650;border-bottom:1px solid rgba(29,78,216,.25);padding-bottom:1px}
 .tag{font-size:11px;color:var(--ink3)}
+.missing{margin:0 18px 16px;padding:10px 12px;border:1px dashed #d7deea;border-radius:10px;background:#f8fafc;color:var(--ink3);font-size:12px;line-height:1.65}
 footer{margin:22px 14px 0;padding:16px 18px;background:#e9eef6;border-radius:12px;color:var(--ink2);font-size:12px;line-height:1.75}
 footer strong{color:var(--ink)}
 @media(max-width:480px){header{padding:24px 18px 22px}h1{font-size:22px}.item{padding:13px 14px}.item p,.src{margin-left:0}.sec-head{padding:12px 14px}.en{display:none}}
@@ -59,6 +61,7 @@ footer strong{color:var(--ink)}
 <div class="toolbar">
   <label for="dateSelect">历史存档</label>
   <select id="dateSelect" aria-label="选择日期"></select>
+  <input id="searchInput" type="search" placeholder="搜索标题、主体、来源或关键词" aria-label="搜索简报">
   <button id="toggleAll" type="button">全部收起</button>
   <span id="status">本地存档已加载</span>
 </div>
@@ -88,7 +91,8 @@ footer strong{color:var(--ink)}
       var head=el('div','sec-head');var dot=el('span','dot');dot.style.background=colors[s.id]||'#64748b';head.appendChild(dot);head.appendChild(el('h2','',s.name));head.appendChild(el('span','en',s.en||''));
       var btn=el('button','sec-toggle','收起');btn.type='button';btn.setAttribute('aria-expanded','true');btn.addEventListener('click',function(){sec.classList.toggle('is-collapsed');sync(sec);refreshAll();});head.appendChild(btn);sec.appendChild(head);
       var body=el('div','sec-body');
-      (s.items||[]).forEach(function(it){seq++;var item=el('div','item');var top=el('div','item-top');top.appendChild(el('span','num',String(it.num||seq)));top.appendChild(el('h3','',it.title||''));item.appendChild(top);item.appendChild(el('p','',it.summary||''));var src=el('div','src');src.appendChild(el('span','tag',[it.published_at,it.source].filter(Boolean).join(' · ')));if(it.url){var link=el('a','','阅读原文 ↗');link.href=it.url;link.target='_blank';link.rel='noopener';src.appendChild(link);}item.appendChild(src);body.appendChild(item);});
+      (s.items||[]).forEach(function(it){seq++;var item=el('div','item');item.dataset.search=JSON.stringify([it.title,it.summary,it.source,it.published_at].filter(Boolean)).toLowerCase();var top=el('div','item-top');top.appendChild(el('span','num',String(it.num||seq)));top.appendChild(el('h3','',it.title||''));item.appendChild(top);item.appendChild(el('p','',it.summary||''));var src=el('div','src');src.appendChild(el('span','tag',[it.published_at,it.source].filter(Boolean).join(' · ')));if(it.url){var link=el('a','','阅读原文 ↗');link.href=it.url;link.target='_blank';link.rel='noopener';src.appendChild(link);}else{src.appendChild(el('span','tag','原文链接待核验'));}item.appendChild(src);body.appendChild(item);});
+      if(s.missing){var note=el('div','missing',s.missing);body.appendChild(note);}
       sec.appendChild(body);main.appendChild(sec);
     });
     nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){var sec=document.querySelector(a.getAttribute('href'));if(sec){sec.classList.remove('is-collapsed');sync(sec);refreshAll();}});});
@@ -96,6 +100,22 @@ footer strong{color:var(--ink)}
   }
   function fillSelect(current){var sel=document.getElementById('dateSelect');sel.textContent='';archiveIndex.forEach(function(x){var o=el('option','',x.date);o.value=x.date;if(x.date===current)o.selected=true;sel.appendChild(o);});sel.addEventListener('change',function(){location.href='?date='+encodeURIComponent(sel.value);});}
   document.getElementById('toggleAll').addEventListener('click',function(){var secs=[].slice.call(document.querySelectorAll('main section'));var any=secs.some(function(s){return !s.classList.contains('is-collapsed');});secs.forEach(function(s){s.classList.toggle('is-collapsed',any);sync(s);});refreshAll();});
+  document.getElementById('searchInput').addEventListener('input',function(e){
+    var q=(e.target.value||'').trim().toLowerCase();
+    var visibleCount=0;
+    document.querySelectorAll('main section').forEach(function(sec){
+      var shown=0;
+      sec.querySelectorAll('.item').forEach(function(item){
+        var hit=!q||(item.dataset.search||'').indexOf(q)>=0;
+        item.style.display=hit?'':'none';
+        if(hit)shown++;
+      });
+      sec.style.display=shown?'':'none';
+      visibleCount+=shown;
+      if(q&&shown){sec.classList.remove('is-collapsed');sync(sec);}
+    });
+    document.getElementById('status').textContent=q?('匹配 '+visibleCount+' 条'):'本地存档已加载';
+  });
   render(data);fillSelect(data.brief_date);
 })();
 </script>

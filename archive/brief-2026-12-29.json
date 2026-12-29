@@ -1,0 +1,208 @@
+{
+  "brief_date": "2026-12-29",
+  "title": "每日全球要闻简报",
+  "window_label": "统计窗口：2026-12-28 09:00 至 2026-12-29 09:00（北京时间）",
+  "item_count": 20,
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "en": "Artificial Intelligence",
+      "items": [
+        {
+          "title": "国家数据局公布日均词元调用量",
+          "summary": "国家数据局披露，截至 2026 年 11 月底，中国日均词元调用量超过 1200 万亿；2024 年初为 1000 亿，2026 年 6 月为 500 万亿。",
+          "published_at": "2026-12-28",
+          "source": "新华财经",
+          "url": "https://finance.eastmoney.com/a/202612283965360481.html"
+        },
+        {
+          "title": "SK 海力士宣布 HBM4E 开发完成并提前量产",
+          "summary": "SK 海力士称，HBM4E 引脚速率达到 16 Gbps 以上，能效提升 20% 以上。",
+          "published_at": "2026-12-28",
+          "source": "新华财经",
+          "url": "https://finance.eastmoney.com/a/202612283965360481.html"
+        },
+        {
+          "title": "地平线与比亚迪签署五年战略合作协议",
+          "summary": "比亚迪拟以每股 3.439 港元认购约 1.134 亿股，认购金额约 3.9 亿港元；地平线同时向比亚迪发行约 0.929 亿份认股权证。",
+          "published_at": "2026-12-28",
+          "source": "新华财经",
+          "url": "https://finance.eastmoney.com/a/202612283965360481.html"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技",
+      "en": "Science & Technology",
+      "items": [
+        {
+          "title": "快舟十二号一级发动机系统试车成功",
+          "summary": "快舟航天空间科技有限公司称，试验过程中发动机工作正常，传感器数据采集正常；火箭近地轨道运载能力不低于 10 吨，计划 2027 年首飞。",
+          "published_at": "2026-12-28",
+          "source": "快舟航天空间科技有限公司",
+          "url": "https://m.weibo.cn/detail/5381082343277184"
+        },
+        {
+          "title": "欧洲“织女星-C”发射 6 颗雷达卫星",
+          "summary": "欧洲航天局称，6 颗意大利 IRIDE 星座 Nimbus 合成孔径雷达卫星被部署至约 550 公里轨道，IRIDE 星座在轨卫星总数达到 45 颗。",
+          "published_at": "2026-12-29",
+          "source": "新华社",
+          "url": "https://36kr.com/newsflashes/4132685620422149"
+        },
+        {
+          "title": "黄河旋风 12 英寸金刚石热沉片研制成功",
+          "summary": "新华财经报道，公司已研制成功 12 英寸金刚石热沉片，8 英寸产品良品率超过 90%。",
+          "published_at": "2026-12-28",
+          "source": "新华财经",
+          "url": "http://www.cnfin.com/?q=%E7%96%AF%E7%8B%82%EF%BC%81%E4%B9%A0%E9%85%92%E5%80%9F%E5%A3%B3%E6%A6%82%E5%BF%B5%E7%82%92%E4%B8%8D%E5%81%9C%EF%BC%81%E8%B4%B5%E7%BB%93%E8%82%A1%E4%BB%A32%E8%B7%8C%E5%81%9C%EF%BC%8C%E8%B4%B5%E5%B9%BF%E7%BD%91%E7%BB%9C2%E6%B6%A8%E5%81%9C%E6%8E%A5%E5%8A%9B"
+        }
+      ]
+    },
+    {
+      "id": "military",
+      "name": "军事",
+      "en": "Military",
+      "items": [
+        {
+          "title": "美军对古巴实施精确打击",
+          "summary": "美方称行动于当地时间 12 月 28 日凌晨实施，4 架 F-35A 投下小直径炸弹；美方称目标包括哈瓦那港军事设施和海军造船厂。古巴方面称美方行动侵犯古巴主权和领土完整。",
+          "published_at": "2026-12-28",
+          "source": "新华社",
+          "url": "http://www.xinhuanet.com/world/20261228/15141ff5d5b145b4b713c372ca508e6e/c.html"
+        },
+        {
+          "title": "古巴宣布与美国断绝外交关系",
+          "summary": "古巴外长罗德里格斯 12 月 28 日宣布，美国外交人员必须立即撤离古巴领土。",
+          "published_at": "2026-12-29",
+          "source": "新华社",
+          "url": "http://m.toutiao.com/group/7724506771221496346/"
+        }
+      ],
+      "missing": "本期未核验到第 3 条符合来源要求的事件，未以旧闻、预测或无链接传闻补足。"
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "en": "Politics",
+      "items": [
+        {
+          "title": "塞尔维亚选举委员会公布初步计票结果",
+          "summary": "萨伊契奇获得 84.82% 的选票，在首轮投票中胜出；初步统计覆盖 99.13% 的投票站。",
+          "published_at": "2026-12-29",
+          "source": "新华社",
+          "url": "http://news.china.com.cn/2026-12/29/content_118831713.shtml"
+        },
+        {
+          "title": "中国人民银行法修订草案提请三审",
+          "summary": "草案三审稿拟增加宏观审慎管理目标，完善中国人民银行职责，并增加打击非法从事信用评级、银行间债券市场、货币市场等非法金融活动的规定。",
+          "published_at": "2026-12-28",
+          "source": "央视新闻",
+          "url": "https://www.cls.cn/subject/1350"
+        }
+      ],
+      "missing": "本期未核验到第 3 条符合来源要求的事件，未以旧闻、预测或无链接传闻补足。"
+    },
+    {
+      "id": "finance",
+      "name": "财经",
+      "en": "Finance",
+      "items": [
+        {
+          "title": "国务院关税税则委员会公布 2027 年关税调整方案",
+          "summary": "自 2027 年 1 月 1 日起，中国将对 936 项商品实施低于最惠国税率的进口暂定税率。",
+          "published_at": "2026-12-28",
+          "source": "新华社",
+          "url": "http://m.toutiao.com/group/7724506771221496346/"
+        },
+        {
+          "title": "国家外汇管理局公布 11 月外汇市场交易数据",
+          "summary": "2026 年 11 月，中国外汇市场成交 32.27 万亿元人民币，等值 4.81 万亿美元；1—11 月累计成交 294.50 万亿元人民币，等值 43.14 万亿美元。",
+          "published_at": "2026-12-28",
+          "source": "国家外汇管理局",
+          "url": "http://www.safe.gov.cn/internet_app/search?df=2026-12-22&dt=2026-12-28&order=releasetime&p=1"
+        }
+      ],
+      "missing": "本期未核验到第 3 条符合来源要求的事件，未以旧闻、预测或无链接传闻补足。"
+    },
+    {
+      "id": "film",
+      "name": "影视",
+      "en": "Film & TV",
+      "items": [
+        {
+          "title": "2026 年贺岁档票房突破 17 亿元",
+          "summary": "据灯塔专业版，截至 12 月 28 日，2026 年贺岁档总票房含预售突破 17 亿元；《复仇者联盟 5》《悲惨世界》《王俊凯“当·潮汐漫溢”演唱会》暂列前三。",
+          "published_at": "2026-12-29",
+          "source": "北京日报、首都之窗",
+          "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261229_5025443.html"
+        },
+        {
+          "title": "《复仇者联盟 5》北美次周末票房约 1.18 亿美元",
+          "summary": "据片方估算，影片北美次周末票房约 1.18 亿美元，北美累计约 6.372 亿美元，全球累计约 15.45 亿美元。",
+          "published_at": "2026-12-28",
+          "source": "Media Play News",
+          "url": "https://www.mediaplaynews.com/author/egruenwedel/"
+        }
+      ],
+      "missing": "2027 贺岁档片单发布会已有检索线索，但未取得可直接访问的原文链接，本期不计入正式条目。"
+    },
+    {
+      "id": "sports",
+      "name": "体育",
+      "en": "Sports",
+      "items": [
+        {
+          "title": "王霜包揽 2026 赛季女超金球奖和金靴奖",
+          "summary": "2026 赛季女子职业联赛颁奖典礼于 12 月 28 日在沈阳举行。",
+          "published_at": "2026-12-28",
+          "source": "咪咕体育",
+          "url": "https://www.sina.cn/media/6320391439"
+        },
+        {
+          "title": "澳大利亚足协宣布波波维奇离任",
+          "summary": "澳大利亚足协 12 月 28 日称，托尼·波波维奇将离开澳大利亚男足主教练岗位，转投俱乐部足球；其执教 26 场取得 12 胜 7 平。",
+          "published_at": "2026-12-28",
+          "source": "新华社",
+          "url": "https://english.news.cn/20261228/71157f2f5c074213b026ed918301fb0d/c.html"
+        },
+        {
+          "title": "曼联 2:0 战胜诺丁汉森林",
+          "summary": "蒂莱曼斯和拉什福德进球，曼联暂时脱离英超降级区。",
+          "published_at": "2026-12-28",
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261228-pau-champion-automne-wemby-blessure-manchester-united-premier-league"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "音乐",
+      "en": "Music",
+      "items": [
+        {
+          "title": "张靓颖专辑《集简》上线",
+          "summary": "腾讯音乐娱乐集团称，专辑于 12 月 28 日在 QQ 音乐、酷狗音乐、酷我音乐上线。",
+          "published_at": "2026-12-28",
+          "source": "腾讯音乐娱乐集团",
+          "url": "https://www.sina.cn/media/6604869546"
+        },
+        {
+          "title": "周深首张全英文专辑《SHEN》上线",
+          "summary": "周深工作室称，专辑于 12 月 29 日 0 点上线，制作人包括 Cirkut、Jason Evigan 等。",
+          "published_at": "2026-12-29",
+          "source": "周深工作室",
+          "url": "https://sina.cn/media/7478855230"
+        },
+        {
+          "title": "李宇春新专辑《燃烧》公布发行时间",
+          "summary": "腾讯音乐娱乐集团称，专辑将于 2027 年 1 月 1 日 0 点开启预售，1 月 8 日 10 点正式上线。",
+          "published_at": "2026-12-28",
+          "source": "腾讯音乐娱乐集团",
+          "url": "https://www.sina.cn/media/6604869546"
+        }
+      ]
+    }
+  ]
+}
