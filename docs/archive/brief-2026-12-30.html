@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>每日全球要闻简报 · 2026-12-30</title>
+<style>
+:root{--bg:#f4f6f9;--paper:#fff;--ink:#172033;--ink2:#4b586c;--ink3:#8794a8;--line:#e5eaf1;--accent:#1d4ed8;--soft:#eef4ff;--shadow:0 2px 14px rgba(23,32,51,.06)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.72}
+.wrap{max-width:720px;margin:0 auto;padding:0 0 44px}
+header{background:linear-gradient(155deg,#111c33,#1d3d73 58%,#245092);color:#fff;padding:30px 22px 26px}
+.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;opacity:.72;margin-bottom:10px}
+h1{margin:0;font-size:25px;line-height:1.35;font-weight:750}
+.date{margin-top:10px;font-size:13px;opacity:.88}
+.meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.meta span{font-size:11px;line-height:1.4;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.16)}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--ink2);font-size:12px;font-weight:650;padding:5px 12px;border-radius:999px;background:#f1f4f9}
+nav a:active,nav a:hover{background:var(--soft);color:var(--accent)}
+.filter-bar{max-width:720px;margin:0 auto;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:10px 16px 0}
+.filter-bar::-webkit-scrollbar{display:none}
+.filter-chip{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);color:var(--ink2);border-radius:999px;padding:5px 13px;font-size:12px;font-weight:650;cursor:pointer}
+.filter-chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.toolbar{max-width:720px;margin:0 auto;padding:10px 16px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--ink3)}
+select,button,input{font:inherit}
+select,input{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 10px;font-size:12px}
+#searchInput{min-width:190px;flex:1 1 220px}
+button{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--accent);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer}
+main{padding:16px 14px 0}
+section{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);margin-bottom:16px;overflow:hidden}
+.sec-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);background:#fafbfd}
+.dot{width:8px;height:22px;border-radius:4px;flex:0 0 auto}
+.sec-head h2{margin:0;font-size:16px;font-weight:750}
+.en{font-size:11px;color:var(--ink3);letter-spacing:.08em;margin-left:auto;text-transform:uppercase}
+.sec-toggle{margin-left:8px;flex-shrink:0}
+.sec-body{overflow:hidden}
+section.is-collapsed .sec-body{display:none}
+.item{padding:15px 18px;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.item-top{display:flex;align-items:baseline;gap:9px;margin-bottom:5px}
+.num{font-size:11px;font-weight:750;color:#fff;background:var(--ink3);width:19px;height:19px;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;line-height:1}
+.item h3{margin:0;font-size:15px;font-weight:680;line-height:1.5}
+.item p{margin:0 0 8px 28px;color:var(--ink2);font-size:13.5px;line-height:1.75}
+.src{margin-left:28px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.src a{font-size:12px;color:var(--accent);text-decoration:none;font-weight:650;border-bottom:1px solid rgba(29,78,216,.25);padding-bottom:1px}
+.tag{font-size:11px;color:var(--ink3)}
+.missing{margin:0 18px 16px;padding:10px 12px;border:1px dashed #d7deea;border-radius:10px;background:#f8fafc;color:var(--ink3);font-size:12px;line-height:1.65}
+footer{margin:22px 14px 0;padding:16px 18px;background:#e9eef6;border-radius:12px;color:var(--ink2);font-size:12px;line-height:1.75}
+footer strong{color:var(--ink)}
+@media(max-width:480px){header{padding:24px 18px 22px}h1{font-size:22px}.item{padding:13px 14px}.item p,.src{margin-left:0}.sec-head{padding:12px 14px}.en{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">DAILY GLOBAL BRIEFING</div>
+  <h1>每日全球要闻简报</h1>
+  <div class="date" id="briefDate">统计窗口：2026-12-29 09:00 至 2026-12-30 09:00（北京时间，每日09:00定时执行）</div>
+  <div class="meta" id="briefMeta"><span>8 个领域</span><span>共 24 条</span><span>客观摘报</span><span>不含评论</span><span>附原文链接</span></div>
+</header>
+<nav id="nav"><a href="#ai">AI</a>
+<a href="#tech">科技</a>
+<a href="#military">军事</a>
+<a href="#politics">政治</a>
+<a href="#finance">财经</a>
+<a href="#film">影视</a>
+<a href="#sports">体育</a>
+<a href="#music">音乐</a></nav>
+<div class="filter-bar" id="filterBar" role="tablist" aria-label="按领域筛选"></div>
+<div class="toolbar">
+  <label for="dateSelect">历史存档</label>
+  <select id="dateSelect" aria-label="选择日期"></select>
+  <input id="searchInput" type="search" placeholder="搜索标题、主体、来源或关键词" aria-label="搜索简报">
+  <button id="toggleAll" type="button">全部收起</button>
+  <span id="status">本地存档已加载</span>
+</div>
+<main id="content"></main>
+<footer><strong>说明</strong>：本简报仅列统计窗口内事件的时间、主体、关键数据、信源和原文链接，不含评论、点评、影响分析或立场表述。政治与军事类采用权威信源客观陈述；涉及中国主权与领土完整的表述以中国官方口径为准。</footer>
+</div>
+<script id="archive-index" type="application/json">[{"date": "2026-12-30", "title": "每日全球要闻简报", "window_label": "统计窗口：2026-12-29 09:00 至 2026-12-30 09:00（北京时间，每日09:00定时执行）", "item_count": 24, "file": "archive/brief-2026-12-30.json", "html": "archive/brief-2026-12-30.html"}, {"date": "2026-12-29", "title": "每日全球要闻简报", "window_label": "统计窗口：2026-12-28 15:00 至 2026-12-29 15:10（北京时间，手动触发滚动约24小时）", "item_count": 24, "file": "archive/brief-2026-12-29.json", "html": "archive/brief-2026-12-29.html"}]</script>
+<script id="brief-data" type="application/json">{"brief_date": "2026-12-30", "title": "每日全球要闻简报", "window_label": "统计窗口：2026-12-29 09:00 至 2026-12-30 09:00（北京时间，每日09:00定时执行）", "window_start": "2026-12-29T09:00:00+08:00", "window_end": "2026-12-30T09:00:00+08:00", "generated_at": "2026-12-30T09:08:00+08:00", "timezone": "Asia/Shanghai", "item_count": 24, "max_per_section": 3, "editorial_rule": "仅客观摘报时间、主体、关键数据、信源与原文链接；不含评论、点评、影响分析或立场表述。政治与军事类采用权威信源并标注各方通报归属；涉及中国主权与领土表述以中国官方口径为准。", "sections": [{"id": "ai", "name": "AI", "en": "Artificial Intelligence", "items": [{"title": "蚂蚁 inclusionAI 开源中英双语全双工语音模型 LLaDA3.0-Live", "summary": "据智东西12月29日报道，蚂蚁集团 inclusionAI 当日开源中英双语全双工语音模型 LLaDA3.0-Live，可在输出语音同时持续接收输入。报道称其在 Artificial Analysis 对话动态评测中得分94.3，在 Full-Duplex-Bench v3 任务委派评测中首次成功率为53.0%；正常轮流对话平均接话延迟0.73秒。模型权重与技术报告已在 Hugging Face、ModelScope、GitHub 和 arXiv 发布。", "published_at": "2026-12-29 21:32", "source": "智东西（今日头条转载）", "url": "http://m.toutiao.com/group/7724718370917974556/"}, {"title": "蚂蚁灵波宣布完成60亿元A轮融资", "summary": "12月29日，蚂蚁集团旗下具身智能企业蚂蚁灵波宣布完成60亿元A轮融资，20余家产业和财务投资机构参投，蚂蚁集团持续参投；本轮资金将用于具身原生基础模型研发及商业化落地。公开信息显示，蚂蚁灵波成立于2024年12月。", "published_at": "2026-12-29 16:55", "source": "金融时报（腾讯新闻转载）", "url": "http://news.qq.com/rain/a/20261229A0ERH100"}, {"title": "字节跳动发布世界模型 SeedWorld 1.0 Preview", "summary": "据凤凰网科技12月30日汇总报道，字节跳动12月29日发布可编程世界模型 SeedWorld 1.0 Preview，支持以文本、图片、视频、草图和3D几何体创建可交互4D场景，并支持指定相机路径、模拟物理规律与联合生成环境音；该版本目前面向受邀企业合作伙伴开放。", "published_at": "2026-12-29", "source": "凤凰网科技", "url": "https://tech.ifeng.com/c/8zGoaCt9RES?_pcsta_aisource_doubao"}]}, {"id": "tech", "name": "科技", "en": "Science & Technology", "items": [{"title": "华为 nova 17 标准版与 FreeClip 2 匠心系列开启预约", "summary": "据爱范儿12月30日早报，华为商城显示 nova 17 标准版于12月29日12:08开启预约，配备12GB内存及256GB/512GB存储；预约于2027年1月5日14:30结束，当日举行 nova 17 系列发布会并于18:08开启全款预售。FreeClip 2 耳夹耳机匠心系列于12月29日10:08开启预约。", "published_at": "2026-12-30 08:16", "source": "爱范儿（今日头条转载）", "url": "http://m.toutiao.com/group/7724884287547294246/"}, {"title": "美国国防部将长鑫存储移出所谓“涉军企业”名单", "summary": "据腾讯新闻12月30日转引路透社报道，美国国防部12月28日更新《联邦公报》，将中国存储芯片制造商长鑫存储从所谓“涉军企业”名单中移除；公告同时表示，该决定不影响美方今后依据新理由将其重新列入名单的权利。", "published_at": "2026-12-30 08:01", "source": "腾讯新闻（转引路透社）", "url": "http://news.qq.com/rain/a/20261230A0540S00"}, {"title": "行业消息称成熟制程晶圆代工2027年一季度报价上涨超20%", "summary": "据腾讯新闻“每日头条芯闻”12月30日汇总，有行业消息称成熟制程晶圆代工2027年第一季度报价上涨超过20%。该报道同时提及东芝继续出售铠侠股份等产业动态。", "published_at": "2026-12-30 08:01", "source": "腾讯新闻", "url": "http://news.qq.com/rain/a/20261230A0540S00"}]}, {"id": "military", "name": "军事", "en": "Military", "items": [{"title": "俄方称俄乌将于12月30日至31日按“700换700”交换1400名被俘人员", "summary": "据新华社12月30日报道，俄罗斯总统助理梅金斯基12月29日表示，为履行俄美乌阿布扎比会谈协议，12月30日至31日俄乌双方将按“700人对700人”方式交换共1400名被俘人员。美国总统特朗普同日称交换在白俄罗斯进行，新年停火将于莫斯科时间12月31日0时01分生效。", "published_at": "2026-12-30 00:25", "source": "新华网客户端", "url": "https://app.xinhuanet.com/news/article.html?articleId=20261230a1c1631e9ba448cbb3ae56cfa52d2e7a"}, {"title": "美军两架F-16战机在亚利桑那州图森机场滑行时相撞", "summary": "据央视新闻客户端12月30日报道，当地时间12月29日，两架隶属于美国亚利桑那州空军国民警卫队第162联队的F-16战斗机在图森国际机场滑行时发生碰撞并起火，两名飞行员安全逃生；事故原因及飞机受损情况仍在调查。", "published_at": "2026-12-30 07:37", "source": "央视新闻客户端（国际在线转载）", "url": "https://news.cri.cn/20261230/7e3deeed-c129-438d-b97b-57778843e1b8.html"}, {"title": "中央军委表彰全军军事训练先进单位和先进个人", "summary": "据央视新闻12月29日报道，中央军委日前印发通报，对10个全军军事训练先进单位和20名全军军事训练先进个人予以表彰。国防部网站12月30日刊发了先进单位和个人光荣榜。", "published_at": "2026-12-29 18:00", "source": "央视新闻", "url": "https://ysxw.cctv.cn/article.html?channelId=1119&item_id=5189486940342866713&toc_style_id=feeds_default"}]}, {"id": "politics", "name": "政治", "en": "Politics", "items": [{"title": "李强在桂林会见缅甸总统敏昂莱", "summary": "据外交部网站12月29日消息，国务院总理李强当日在广西桂林会见来华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱。敏昂莱表示，缅方坚定恪守一个中国原则，认为台湾是中国领土不可分割的一部分，反对“台独”，愿同中方推进中缅经济走廊建设并共同打击电诈犯罪。", "published_at": "2026-12-29 15:53", "source": "中华人民共和国外交部", "url": "https://www.mfa.gov.cn/zyxw/202612/t20261229_12088018.shtml"}, {"title": "石谋军任黑龙江省副省长、代理省长", "summary": "据新华社12月29日报道，黑龙江省第十四届人大常委会第三十二次会议当日决定，接受梁惠玲辞去黑龙江省人民政府省长职务的请求，任命石谋军为黑龙江省人民政府副省长、代理省长。", "published_at": "2026-12-29 20:11", "source": "新华网", "url": "http://www.xinhuanet.com/20261229/ebc952e2f544473cabf183af6d533f32/c.html"}, {"title": "杨秀玲任北京市副市长", "summary": "据北京日报消息，12月29日下午，北京市十六届人大常委会第二十八次会议表决决定任命杨秀玲为北京市副市长。", "published_at": "2026-12-29 20:16", "source": "上观新闻（转引北京日报）", "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1239010&sid=200"}]}, {"id": "finance", "name": "财经", "en": "Finance", "items": [{"title": "美股三大指数12月29日集体收跌，黄金原油回落", "summary": "据央广财经12月30日早报，当地时间12月29日收盘，道琼斯工业平均指数跌0.05%报50455.94点，纳斯达克综合指数跌0.61%报24936.33点，标普500指数跌0.34%报7393.40点；欧洲三大股指涨跌不一。截至北京时间12月30日5时左右，COMEX黄金报3558美元/盎司、跌1.25%，COMEX白银报41.385美元/盎司、跌1.21%，NYMEX WTI原油报78.71美元/桶，ICE布伦特原油报86.88美元/桶。", "published_at": "2026-12-30 07:05", "source": "央广财经（今日头条转载）", "url": "http://m.toutiao.com/group/7724865986365293094/"}, {"title": "A股、港股12月29日收涨，上证指数报3562.50点", "summary": "12月29日收盘，上证指数涨0.25%报3562.50点，深证成指涨0.42%报10317.81点，创业板指涨0.23%报2199.48点，沪深两市超3400只个股上涨；恒生指数涨0.50%报22496.09点，恒生科技指数涨0.48%报3512.56点。", "published_at": "2026-12-30 07:05", "source": "央广财经（今日头条转载）", "url": "http://m.toutiao.com/group/7724865986365293094/"}, {"title": "2027年“两新”政策发布：家电数码不再纳入中央补助，新增适老改造、清洁机器人与壁挂炉换新", "summary": "据财新网12月29日报道，国家发展改革委、财政部当日发布2027年大规模设备更新和消费品以旧换新政策通知，家电、数码和智能产品不再列入中央补助清单；汽车补贴仅支持新能源乘用车，报废更新补助车价的12%、每辆不超过2万元，置换更新补助8%、每辆不超过1.5万元，并新增直接新购补助6%、每辆不超过1.3万元；同时新增家庭安全节能适老更新改造、家庭清洁机器人购置和北方“煤改气”壁挂炉换新支持。", "published_at": "2026-12-29 20:45", "source": "财新网（据国家发展改革委、财政部通知）", "url": "https://finance.caixin.com/2026-12-29/102520289.html?originReferrer=doubao"}]}, {"id": "film", "name": "影视", "en": "Film & TV", "items": [{"title": "2026跨年档预售票房突破6000万元，《五月天5525大电影》点映及预售破3000万", "summary": "据《中国电影报》12月29日报道，截至当日，2026年跨年档（12月31日）预售票房突破6000万元；《五月天5525大电影：昨日重现》点映及预售总票房突破3000万元。12月28日，国家电影局主办的“电影，这一年”2027贺岁档片单发布会在北京举行，本周有近20部新片上映。", "published_at": "2026-12-29 22:16", "source": "中国电影报（今日头条转载）", "url": "http://m.toutiao.com/group/7724729616715268662/"}, {"title": "诺兰电影《奥德赛》12月30日在国内视频平台首播", "summary": "据IT之家12月29日消息，华为视频宣布克里斯托弗·诺兰执导电影《奥德赛》于12月30日10:00在华为视频全网同步首播。报道称该片全球票房已突破17.06亿美元，为诺兰执导作品中票房最高的一部。", "published_at": "2026-12-29 19:51", "source": "IT之家（今日头条转载）", "url": "http://m.toutiao.com/group/7724692360008909348/"}, {"title": "韩国预售：《沙丘3》连续3天位居预售第一", "summary": "据韩国《ER经济评论》12月30日报道，12月30日《沙丘3》以29.5%的预售占有率、约16.812万名预售观众连续3天位居韩国预售榜第一；该片自12月16日在韩上映以来累计观众约127.3149万人次。", "published_at": "2026-12-30 00:04", "source": "韩国ER经济评论", "url": "https://www.econovill.com/news/articleView.html?idxno=762700"}]}, {"id": "sports", "name": "体育", "en": "Sports", "items": [{"title": "CBA常规赛：江苏肯帝亚98比74战胜新疆广汇能源", "summary": "据CBA联赛官方微博12月29日消息，2026—2027赛季CBA常规赛第20轮，江苏肯帝亚98比74战胜新疆广汇能源；江苏队庞峥麟得到28分，新疆队辛普森得到15分并送出14次助攻。", "published_at": "2026-12-29 21:56", "source": "CBA联赛官方微博", "url": "https://m.weibo.cn/detail/5381581988692330"}, {"title": "NBA：森林狼113比101击败掘金，戈贝尔贡献17分20篮板", "summary": "据新浪体育12月30日报道，北京时间12月29日NBA常规赛，森林狼客场113比101击败掘金，终结掘金四连胜；戈贝尔得到17分、20个篮板和6次助攻。", "published_at": "2026-12-30 08:00", "source": "新浪体育", "url": "https://k.sina.cn/article_7857201856_1d45362c001908y60j.html"}, {"title": "新华社体育部评出2026年中国体育十大新闻，大连英博中超夺冠入选", "summary": "新华社体育部12月29日评出2026年中国体育十大新闻。其中，大连英博在中超末轮逆转夺冠入选；报道援引数据称本赛季中超累计现场观众突破700万人次、场均观众近3万人，大连英博主场场均观众61516人。", "published_at": "2026-12-29 17:33", "source": "新华社（九派新闻转载）", "url": "http://m.toutiao.com/group/7724656696852840988/"}]}, {"id": "music", "name": "音乐", "en": "Music", "items": [{"title": "周深专辑《SHEN》在多个国家和地区iTunes专辑榜登顶", "summary": "据澎湃新闻12月30日报道，援引Kworb截至12月29日数据，周深首张全英文专辑《SHEN》在澳大利亚、加拿大、马来西亚、新加坡及中国港澳台地区iTunes专辑榜登顶，在英国列第3、法国第5、爱尔兰第8、德国第12；周深同日首次进入Kworb全球数字音乐艺人排名，列第66位。", "published_at": "2026-12-30 08:32", "source": "澎湃新闻（今日头条转载）", "url": "http://m.toutiao.com/group/7724888354851979812/"}, {"title": "周杰伦单曲《摇滚圣徒》12月30日0时上线，MV于当日12时首播", "summary": "据澎湃新闻12月29日报道，杰威尔音乐当日宣布周杰伦单曲《摇滚圣徒》于12月30日0时在各大数字音乐平台上线，MV于30日12时首播；该曲为周杰伦专辑《太阳之子》收录曲《圣徒》的摇滚改编版本。", "published_at": "2026-12-29 21:11", "source": "澎湃新闻", "url": "https://m.thepaper.cn/newsDetail_forward_34811060"}, {"title": "2027浙江卫视跨年演唱会将于12月31日在衢州举行", "summary": "据中国蓝新闻12月30日消息，“更好——2027浙江卫视跨年演唱会”将于12月31日19:30在衢州市体育中心体育场举行，时长约300分钟；公布的参演人员包括张韶涵、张信哲、范丞丞、关晓彤、李昀锐、周震南、GAI周延等。", "published_at": "2026-12-30 06:46", "source": "中国蓝新闻（今日头条转载）", "url": "http://m.toutiao.com/group/7724861130383852086/"}]}]}</script>
+<script>
+(function(){
+  var data=JSON.parse(document.getElementById('brief-data').textContent);
+  var colors={ai:'#3b82f6',tech:'#0ea5e9',military:'#ef4444',politics:'#8b5cf6',finance:'#16a34a',film:'#f59e0b',sports:'#10b981',music:'#ec4899'};
+  var activeDomain='all';
+  var archiveIndex=[];
+  try{archiveIndex=JSON.parse(document.getElementById('archive-index').textContent||'[]');}catch(e){archiveIndex=[];}
+  function el(tag,cls,text){var n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
+  function sync(sec){var b=sec.querySelector('.sec-toggle');var c=sec.classList.contains('is-collapsed');b.textContent=c?'展开':'收起';b.setAttribute('aria-expanded',c?'false':'true');}
+  function refreshAll(){var secs=[].slice.call(document.querySelectorAll('main section'));var all=secs.every(function(s){return s.classList.contains('is-collapsed');});document.getElementById('toggleAll').textContent=all?'全部展开':'全部收起';}
+  function render(issue){
+    document.title='每日全球要闻简报 · '+issue.brief_date;
+    document.getElementById('briefDate').textContent=issue.window_label||'';
+    var meta=document.getElementById('briefMeta');meta.textContent='';
+    [issue.sections.length+' 个领域','共 '+(issue.item_count||0)+' 条','客观摘报','不含评论','附原文链接'].forEach(function(t){meta.appendChild(el('span','',t));});
+    var nav=document.getElementById('nav');nav.textContent='';
+    var main=document.getElementById('content');main.textContent='';var seq=0;
+    issue.sections.forEach(function(s){
+      var a=el('a','',s.name);a.href='#'+s.id;nav.appendChild(a);
+      var sec=el('section');sec.id=s.id;
+      var head=el('div','sec-head');var dot=el('span','dot');dot.style.background=colors[s.id]||'#64748b';head.appendChild(dot);head.appendChild(el('h2','',s.name));head.appendChild(el('span','en',s.en||''));
+      var btn=el('button','sec-toggle','收起');btn.type='button';btn.setAttribute('aria-expanded','true');btn.addEventListener('click',function(){sec.classList.toggle('is-collapsed');sync(sec);refreshAll();});head.appendChild(btn);sec.appendChild(head);
+      var body=el('div','sec-body');
+      (s.items||[]).forEach(function(it){seq++;var item=el('div','item');item.dataset.search=JSON.stringify([it.title,it.summary,it.source,it.published_at].filter(Boolean)).toLowerCase();var top=el('div','item-top');top.appendChild(el('span','num',String(it.num||seq)));top.appendChild(el('h3','',it.title||''));item.appendChild(top);item.appendChild(el('p','',it.summary||''));var src=el('div','src');src.appendChild(el('span','tag',[it.published_at,it.source].filter(Boolean).join(' · ')));if(it.url){var link=el('a','','阅读原文 ↗');link.href=it.url;link.target='_blank';link.rel='noopener';src.appendChild(link);}else{src.appendChild(el('span','tag','原文链接待核验'));}item.appendChild(src);body.appendChild(item);});
+      if(s.missing){var note=el('div','missing',s.missing);body.appendChild(note);}
+      sec.appendChild(body);main.appendChild(sec);
+    });
+    nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){var sec=document.querySelector(a.getAttribute('href'));if(sec){sec.classList.remove('is-collapsed');sync(sec);refreshAll();}});});
+    var filterBar=document.getElementById('filterBar');filterBar.textContent='';
+    [{id:'all',name:'全部'}].concat(issue.sections.map(function(s){return {id:s.id,name:s.name};})).forEach(function(c){
+      var b=el('button','filter-chip'+(c.id===activeDomain?' active':''),c.name);
+      b.type='button';b.setAttribute('data-domain',c.id);
+      b.addEventListener('click',function(){
+        activeDomain=c.id;
+        filterBar.querySelectorAll('.filter-chip').forEach(function(x){x.classList.toggle('active',x===b);});
+        if(c.id!=='all'){var target=document.getElementById(c.id);if(target){target.classList.remove('is-collapsed');sync(target);refreshAll();}}
+        applyFilters();
+      });
+      filterBar.appendChild(b);
+    });
+    refreshAll();
+  }
+  function applyFilters(){
+    var q=(document.getElementById('searchInput').value||'').trim().toLowerCase();
+    var visibleCount=0;
+    document.querySelectorAll('main section').forEach(function(sec){
+      var domainOk=activeDomain==='all'||sec.id===activeDomain;
+      var shown=0;
+      sec.querySelectorAll('.item').forEach(function(item){
+        var hit=!q||(item.dataset.search||'').indexOf(q)>=0;
+        var vis=hit&&domainOk;
+        item.style.display=vis?'':'none';
+        if(vis)shown++;
+      });
+      sec.style.display=(domainOk&&shown)?'':'none';
+      visibleCount+=shown;
+      if(q&&shown&&domainOk){sec.classList.remove('is-collapsed');sync(sec);}
+    });
+    var status=document.getElementById('status');
+    if(q){status.textContent='匹配 '+visibleCount+' 条';}
+    else if(activeDomain!=='all'){var chip=document.querySelector('.filter-chip.active');status.textContent='已筛选：'+(chip?chip.textContent:'');}
+    else{status.textContent='本地存档已加载';}
+  }
+  function fillSelect(current){
+    var sel=document.getElementById('dateSelect');sel.textContent='';
+    archiveIndex.forEach(function(x){var o=el('option','',x.date);o.value=x.date;if(x.date===current)o.selected=true;sel.appendChild(o);});
+    sel.addEventListener('change',function(){
+      var date=sel.value;if(!date||date===current)return;
+      var inArchive=location.pathname.indexOf('/archive/')!==-1;
+      window.location.href=inArchive?('brief-'+date+'.html'):('archive/brief-'+date+'.html');
+    });
+  }
+  document.getElementById('toggleAll').addEventListener('click',function(){var secs=[].slice.call(document.querySelectorAll('main section'));var any=secs.some(function(s){return !s.classList.contains('is-collapsed');});secs.forEach(function(s){s.classList.toggle('is-collapsed',any);sync(s);});refreshAll();});
+  document.getElementById('searchInput').addEventListener('input',applyFilters);
+  render(data);fillSelect(data.brief_date);applyFilters();
+})();
+</script>
+</body>
+</html>
